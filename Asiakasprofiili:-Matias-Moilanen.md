@@ -8,7 +8,7 @@ jälkeen hän meni töihin. Hän on ollut vuokrafirman listoilla ja
 tehnyt erilaisia hanttihommia. Matiaksella harrastaa eksoottisiä eläimiä varaani ja hämähäkki kuuluvat kalustoon.
 
 ### Arvo: 
-uskalikko
+Uskalikko
 
 
 ### Ryhmä/segmentti:
