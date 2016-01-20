@@ -1,3 +1,7 @@
+# Maija Laatikka
+
+![](https://openclipart.org/image/300px/svg_to_png/181752/womanmoney.png&disposition=attachment)
+
 ### Maija Laatikka
 
 Maija Laatikka
