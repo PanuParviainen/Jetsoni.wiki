@@ -4,7 +4,6 @@
 
 ### Maija Laatikka
 
-Maija Laatikka
 Maija on 34-vuotias 
 tilapalveluasiantuntija 
 Latopolis Oy tilapalvelu-
