@@ -9,7 +9,8 @@ Latopolis Oy tilapalvelu-
 yhtiössä. Maija asuu Jyväskylässä harrastaa rivitanssia ja viinin tekoa, joista julkaisee blogia. 
 Vapaa-ajallaan hän myös lenkittää naapurien koira, koska omistajat ovat vanhoja ihmisiä-
 
-Arvo: Sijoittuu arvokeskiöön
+### Arvo:
+Sijoittuu arvokeskiöön
 
 ### Ryhmä/segmentti:
 
