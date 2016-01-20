@@ -2,7 +2,7 @@
 
 [Asiakas1, Jarno Purnu](Asiakasprofiili1)
 
-[Asiakas2, Olga Tammimäki](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md#persoona-2)
+[Asiakas2, Olga Tammimäki](Asiakasprofiili2)
 
 [Asiakas3, Simo Selin](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md#persoona-3)
 
