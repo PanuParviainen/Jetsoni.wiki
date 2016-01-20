@@ -67,6 +67,7 @@ Sisällysluettelo ?
 * https://en.wikipedia.org/wiki/Stakeholder_analysis
 * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 * Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
+https://www.lucidchart.com/publicSegments/view/536b4b25-7885-435a-b105-cb61d1760a19/image.png
 
 Sidosryhmät (esimerkkejä)
 
