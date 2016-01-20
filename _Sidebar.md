@@ -1,4 +1,4 @@
-* || [Kotisivu](https://github.com/PanuParviainen/Jetsoni/wiki/Jetsoni---Ryhm%C3%A4n-Kotisivu) ||
+* || [Kotisivu](https://github.com/PanuParviainen/Jetsoni/wiki) ||
 * || [Vaatimusmäärittely](https://github.com/PanuParviainen/Jetsoni/wiki/Vaatimusm%C3%A4%C3%A4rittely) ||
 * || [Asiakaspersoonat](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakaspersoonat) ||
 * || [Scenaariot](https://github.com/PanuParviainen/Jetsoni/wiki/Scenaariot) ||
