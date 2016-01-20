@@ -2,7 +2,7 @@
 
 Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
 
-https://www.lucidchart.com/publicSegments/view/4e75d475-6827-4181-a8b1-fae38d997ddc/image.jpeg
+![](https://www.lucidchart.com/publicSegments/view/4e75d475-6827-4181-a8b1-fae38d997ddc/image.jpeg)
 
 tv:NarsuMan
 
