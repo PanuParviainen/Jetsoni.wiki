@@ -6,8 +6,8 @@ Tänne näin kivasti jippii.....
 * Tarve
 * Markinnointi
 * Osto
-* Käyttöönotto
+* Tuote kotiin keinolla x
+* Käyttöönotto 
 * Käyttö
 * Kehitys/palvelut
 * Huolto/tuki
-* 
