@@ -1,3 +1,13 @@
 Tänne näin kivasti jippii.....
 
 ![](https://www.lucidchart.com/publicSegments/view/14ed31e6-5be0-4165-ac6a-d8efed1ea0e3/image.jpeg)
+
+
+* Tarve
+* Markinnointi
+* Osto
+* Käyttöönotto
+* Käyttö
+* Kehitys/palvelut
+* Huolto/tuki
+* 
