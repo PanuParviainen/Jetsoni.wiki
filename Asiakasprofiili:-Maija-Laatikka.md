@@ -2,7 +2,6 @@
 
 ![](https://openclipart.org/image/300px/svg_to_png/181752/womanmoney.png&disposition=attachment)
 
-### Maija Laatikka
 
 Maija on 34-vuotias 
 tilapalveluasiantuntija 
