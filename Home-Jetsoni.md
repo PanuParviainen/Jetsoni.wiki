@@ -1,5 +1,6 @@
 ##Ryhmä Jetsoni:
 ![](https://pbs.twimg.com/profile_images/611188409336512512/7AxUOB3F.jpg)
+
 ||[Joni](https://github.com/H8545/)
 ||[Petteri](https://github.com/K2267/)
 ||[Lasse](https://github.com/Kivikla/)
