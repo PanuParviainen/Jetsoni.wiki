@@ -1,3 +1,3 @@
 Tänne näin kivasti jippii.....
 
-![](https://www.lucidchart.com/documents/view/71756e5d-a0c4-4ace-abfc-95bbba86adc3)
+![](https://www.lucidchart.com/publicSegments/view/14ed31e6-5be0-4165-ac6a-d8efed1ea0e3/image.jpeg)
