@@ -8,7 +8,8 @@ projektimyyjänä KS-Wastemanagement jätepalvelussa. Jarno harrastaa monipuolis
 Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
 Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
 
-Arvo: Uskalikot, vaikuttajat
+### Arvo:
+Uskalikot, vaikuttajat
 
 
 ### Ryhmä/segmentti:
