@@ -1,10 +1,10 @@
 ##Ryhmä Jetsoni:
 ![](https://pbs.twimg.com/profile_images/611188409336512512/7AxUOB3F.jpg)
 
-||[Joni](https://github.com/H8545/)
-||[Petteri](https://github.com/K2267/)
-||[Lasse](https://github.com/Kivikla/)
-||[Panu](https://github.com/PanuParviainen/)||
+|| [Joni](https://github.com/H8545/)
+|| [Petteri](https://github.com/K2267/)
+|| [Lasse](https://github.com/Kivikla/)
+|| [Panu](https://github.com/PanuParviainen/)||
 
 || [Kurssin sivut](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing) ||
 [Vaatimusmäärittely pohja](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-pohja.md) ||
