@@ -5,3 +5,5 @@ Kurssin ryhmätyö:
 * [Petteri](https://github.com/K2267/)
 * [Lasse](https://github.com/Kivikla/)
 * [Panu](https://github.com/PanuParviainen/)
+
+[Kurssin sivut](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing)
