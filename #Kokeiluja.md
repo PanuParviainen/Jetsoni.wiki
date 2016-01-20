@@ -6,6 +6,6 @@ Kurssin ryhmätyö:
 * [Lasse](https://github.com/Kivikla/)
 * [Panu](https://github.com/PanuParviainen/)
 
-[Kurssin sivut](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing) ||
+|| [Kurssin sivut](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing) ||
 [Vaatimusmäärittely pohja](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-pohja.md) ||
-[Vaatimusmäärittely esimerkki](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-esimerkki.md)
+[Vaatimusmäärittely esimerkki](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-esimerkki.md) ||
