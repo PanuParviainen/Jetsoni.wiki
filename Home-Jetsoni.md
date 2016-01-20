@@ -7,4 +7,5 @@
 
 || [Kurssin sivut](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing) ||
 [Vaatimusmäärittely pohja](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-pohja.md) ||
-[Vaatimusmäärittely esimerkki](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-esimerkki.md) ||
+[Vaatimusmäärittely esimerkki](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-esimerkki.md)
+|| [Tuotteen esittely](https://docs.google.com/presentation/d/158z8HqIxII5nT5H2xTvecqrdUDXK2Cei6Dwwt0fuaPs/edit#slide=id.p7) ||
