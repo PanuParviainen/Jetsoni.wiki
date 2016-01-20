@@ -1,7 +1,7 @@
 #KOKEILUJA TODELLAKIN
 Kurssin ryhmätyö:
 ![](https://lh5.googleusercontent.com/-JFOMpX0NyLQ/AAAAAAAAAAI/AAAAAAAA6Z8/X2AljyIKCI8/s0-c-k-no-ns/photo.jpg)
-* Joni
-* Petteri
+* [Joni](https://github.com/H8545/)
+* [Petteri](https://github.com/K2267/)
 * [Lasse](https://github.com/Kivikla/)
-* Panu
+* [Panu](https://github.com/PanuParviainen/)
