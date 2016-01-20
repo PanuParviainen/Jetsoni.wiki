@@ -1,2 +1,2 @@
-Linkit meidän töihin:
-|| [Vaatimusmäärittely](https://github.com/PanuParviainen/Jetsoni/wiki/Vaatimusm%C3%A4%C3%A4rittely) ||
+* || [Kotisivu](https://github.com/PanuParviainen/Jetsoni/wiki/Jetsoni---Ryhm%C3%A4n-Kotisivu) ||
+* || [Vaatimusmäärittely](https://github.com/PanuParviainen/Jetsoni/wiki/Vaatimusm%C3%A4%C3%A4rittely) ||
