@@ -1,4 +1,4 @@
-# Persoona 1
+# Jarno Purnu
 
 ![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
 
