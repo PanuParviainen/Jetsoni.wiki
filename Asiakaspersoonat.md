@@ -18,4 +18,4 @@
 
 [Asiakas 9, Eliisa Avanto](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Eliisa Avanto)
 
-[Jamkin esimerkkipersoonat](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
+[Esimerkkipersoonat (kaikki)](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
