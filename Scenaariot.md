@@ -1,5 +1,5 @@
-[Häkki kotona](https://www.lucidchart.com/publicSegments/view/14ed31e6-5be0-4165-ac6a-d8efed1ea0e3/image.jpeg)
-![](https://www.lucidchart.com/publicSegments/view/14ed31e6-5be0-4165-ac6a-d8efed1ea0e3/image.jpeg)
+[Häkki kotona](https://www.lucidchart.com/publicSegments/view/f2633f11-8218-4079-bb35-0271a39d2a42/image.png)
+![](https://www.lucidchart.com/publicSegments/view/f2633f11-8218-4079-bb35-0271a39d2a42/image.png)
 
 Tänne näin kivasti jippii.....
 
