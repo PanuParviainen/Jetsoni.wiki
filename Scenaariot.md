@@ -1,3 +1,6 @@
+[Yleispäteväscenaario](https://www.lucidchart.com/invitations/accept/b687b8e9-1cf8-405f-9ae8-f70a65cf9c77)
+![](https://www.lucidchart.com/invitations/accept/b687b8e9-1cf8-405f-9ae8-f70a65cf9c77)
+
 [Häkki kotona](https://www.lucidchart.com/publicSegments/view/f2633f11-8218-4079-bb35-0271a39d2a42/image.png)
 ![](https://www.lucidchart.com/publicSegments/view/f2633f11-8218-4079-bb35-0271a39d2a42/image.png)
 
