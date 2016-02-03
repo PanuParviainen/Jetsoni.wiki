@@ -1,5 +1,3 @@
-![](https://www.lucidchart.com/publicSegments/view/4e75d475-6827-4181-a8b1-fae38d997ddc/image.jpeg)
-
 [Asiakas 1, Jarno Purnu](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Jarno-Purnu)
 
 [Asiakas 2, Olga Tammimäki](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Olga Tammimaki)
