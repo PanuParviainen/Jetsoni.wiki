@@ -4,7 +4,7 @@
 
 ## Käyttötapaus 2 
 
-*****TÄHÄN TOINEN******
+https://www.lucidchart.com/documents/edit/d1810f09-8f56-4bbe-95ff-277b20ae9b82
 
 ## Käyttötapaus 3 
 
