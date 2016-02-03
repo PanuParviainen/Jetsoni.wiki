@@ -92,15 +92,15 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-  * [Linkki asiakasprofiiliin 1](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Jarno-Purnu)
-  * [Linkki asiakasprofiiliin 2](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Olga%20Tammimaki)
-  * [Linkki asiakasprofiiliin 3](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Simo-Selin)
-  * [Linkki asiakasprofiiliin 4](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Matias-Moilanen)
-  * [Linkki asiakasprofiiliin 5](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Maija-Laatikka)
-  * [Linkki asiakasprofiiliin 6](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Kalervo-Pulsu)
-  * [Linkki asiakasprofiiliin 7](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Mauri%20%22Sad%20Frog%22%20L****n)
-  * [Linkki asiakasprofiiliin 8](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Jamppa%20K.Ukka)
-  * [Linkki asiakasprofiiliin 9](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Eliisa%20Avanto)
+  * [Jarno Purnu](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Jarno-Purnu)
+  * [Olga Tammmimäki](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Olga%20Tammimaki)
+  * [Simo Selin](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Simo-Selin)
+  * [Matias Moilanen](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Matias-Moilanen)
+  * [Maija Laatikka](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Maija-Laatikka)
+  * [Kalervo Pulsu](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Kalervo-Pulsu)
+  * [Mauri "Sad Frog" L****n](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Mauri%20%22Sad%20Frog%22%20L****n)
+  * [Jamppa K. Ukka](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Jamppa%20K.Ukka)
+  * [Eliisa Avanto](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Eliisa%20Avanto)
 
 ## Sidosryhmäkartta (Stakeholder map)
 
