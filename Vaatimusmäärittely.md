@@ -93,9 +93,12 @@ Tunnistetut asiakasprofiilit
 ## Asiakasprofiilit (Customer Profiles)
 
   * [Linkki asiakasprofiiliin 1](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Jarno-Purnu)
-  * [Linkki asiakasprofiiliin 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-
+  * [Linkki asiakasprofiiliin 2](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Olga%20Tammimaki)
+  * [Linkki asiakasprofiiliin 3](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Simo-Selin)
+  * [Linkki asiakasprofiiliin 4](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Matias-Moilanen)
+  * [Linkki asiakasprofiiliin 5](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Maija-Laatikka)
+  * [Linkki asiakasprofiiliin 6](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Kalervo-Pulsu)
+  * [Linkki asiakasprofiiliin 7](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-)
 
 ## Sidosryhmäkartta (Stakeholder map)
 
