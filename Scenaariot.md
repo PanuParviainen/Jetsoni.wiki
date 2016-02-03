@@ -4,7 +4,8 @@
 ##Scenaario 2
 Tämä kyseinen scenaario kuvastaa häkin tuontia kotiin ja sen käyttöönottamista. 
 
-[Häkki kotona](https://www.lucidchart.com/publicSegments/view/f2633f11-8218-4079-bb35-0271a39d2a42/image.png)
+[Häkki kotona]
+(https://www.lucidchart.com/publicSegments/view/f2633f11-8218-4079-bb35-0271a39d2a42/image.png)
 ![](https://www.lucidchart.com/publicSegments/view/f2633f11-8218-4079-bb35-0271a39d2a42/image.png)
 
 [Videopuhelu - scenaario](https://www.lucidchart.com/documents/edit/600cc3a1-04e7-4a39-84f9-d331edf708c8)
