@@ -2,7 +2,7 @@
 ![](https://www.lucidchart.com/publicSegments/view/e73d963e-7288-4dff-b0d9-b0629c2e4e89/image.jpeg)
 
 ##Scenaario 2
-Tämä kyseinen scenaario kuvastaa häkin tuontia kotiin ja sen käyttöönottaminen. 
+Tämä kyseinen scenaario kuvastaa häkin tuontia kotiin ja sen käyttöönottamista. 
 
 [Häkki kotona](https://www.lucidchart.com/publicSegments/view/f2633f11-8218-4079-bb35-0271a39d2a42/image.png)
 ![](https://www.lucidchart.com/publicSegments/view/f2633f11-8218-4079-bb35-0271a39d2a42/image.png)
