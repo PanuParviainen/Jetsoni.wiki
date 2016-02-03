@@ -8,15 +8,14 @@ Asiakas on ostanut tuotteen ja haluaa tuotteelleen tunnukset.
 
 ###Laatija	Petteri Virtanen.
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 27.1.2016 / Versio 1.0
+  * Prosessi	PetCapsule
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	Asiakas 	-Matias Moilanen
+  * rooli 2	Kauppias	Luku- ja kirjoitusoikeudet
+  * rooli 3	Ylläpito	Kaikki oikeudet
 
 ### Esitiedot/ehdot	
 
