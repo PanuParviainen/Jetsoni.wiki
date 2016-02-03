@@ -1,5 +1,5 @@
-[Yleispäteväscenaario](https://www.lucidchart.com/publicSegments/view/cb017bf4-dbdd-4ddc-a5ed-e98f4a8330cd/image.jpeg)
-![](https://www.lucidchart.com/publicSegments/view/cb017bf4-dbdd-4ddc-a5ed-e98f4a8330cd/image.jpeg)
+[Yleispäteväscenaario](https://www.lucidchart.com/publicSegments/view/e73d963e-7288-4dff-b0d9-b0629c2e4e89/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/e73d963e-7288-4dff-b0d9-b0629c2e4e89/image.jpeg)
 
 [Ajatuksia](https://www.lucidchart.com/publicSegments/view/cb017bf4-dbdd-4ddc-a5ed-e98f4a8330cd/image.jpeg)
 ![](https://www.lucidchart.com/publicSegments/view/cb017bf4-dbdd-4ddc-a5ed-e98f4a8330cd/image.jpeg)
