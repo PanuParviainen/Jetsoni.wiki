@@ -14,7 +14,7 @@ Asiakas on ostanut tuotteen ja haluaa tuotteelleen tunnukset.
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
   * rooli 1	Asiakas 	-Matias Moilanen
-  * rooli 2	Kauppias	Luku- ja kirjoitusoikeudet
+  * rooli 2	Kauppias	Tunnusten luonti
   * rooli 3	Ylläpito	Kaikki oikeudet
 
 ### Esitiedot/ehdot	
@@ -24,9 +24,15 @@ Asiakas on ostanut tuotteen ja haluaa tuotteelleen tunnukset.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
+  * 1	Ohjelmiston lataus puhelimeen tai nettisivulle meno.
+Asiakas Matias lataa puhelimeensa PetCapsule sovelluksen. Jossa on videopuhelu mahdollisuudet ja kirjautumisominaisuudet.
+
+  * 2	Palveluun rekisteröityminen
+Matias Moilanen rekisteröityy palveluun sovelluksen kautta ja tiedot tallentuvat palvelimille. 
+
+  * 3	Tietojen täyttäminen
+
+
 (P1)
   * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
   * 5	
