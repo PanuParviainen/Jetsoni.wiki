@@ -100,7 +100,7 @@ Tunnistetut asiakasprofiilit
   * [Linkki asiakasprofiiliin 6](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Kalervo-Pulsu)
   * [Linkki asiakasprofiiliin 7](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Mauri%20%22Sad%20Frog%22%20L****n)
   * [Linkki asiakasprofiiliin 8](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Jamppa%20K.Ukka)
-  * [Linkki asiakasprofiiliin 9]()
+  * [Linkki asiakasprofiiliin 9](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Eliisa%20Avanto)
 
 ## Sidosryhmäkartta (Stakeholder map)
 
