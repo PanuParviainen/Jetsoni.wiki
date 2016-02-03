@@ -4,8 +4,8 @@
 
 ## Käyttötapaus 2 
 
-[](https://www.lucidchart.com/documents/edit/d1810f09-8f56-4bbe-95ff-277b20ae9b82)
-![](https://www.lucidchart.com/documents/edit/d1810f09-8f56-4bbe-95ff-277b20ae9b82)
+[](https://www.lucidchart.com/publicSegments/view/a08ac484-4512-4364-a1f7-ce7cfffcb008/image.png)
+![](https://www.lucidchart.com/publicSegments/view/a08ac484-4512-4364-a1f7-ce7cfffcb008/image.png)
 
 ## Käyttötapaus 3 
 
