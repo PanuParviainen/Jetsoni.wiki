@@ -46,15 +46,13 @@ Sisällysluettelo ?
 
 ### Tilaaja
 
-  * Kuka on tilaaja, yhteistiedot ?
   - Narsuman
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+
 
 ### Toimittaja
 
-  * Kuka on toimittaja, yhteistiedot ?
   - Jetsoni
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+
 
 ### Aikataulu
 
