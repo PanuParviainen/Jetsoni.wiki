@@ -53,6 +53,7 @@ Sisällysluettelo ?
 ### Toimittaja
 
   * Kuka on toimittaja, yhteistiedot ?
+  - Jetsoni
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Aikataulu
