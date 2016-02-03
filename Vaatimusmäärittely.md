@@ -47,6 +47,7 @@ Sisällysluettelo ?
 ### Tilaaja
 
   * Kuka on tilaaja, yhteistiedot ?
+  - Narsuman
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Toimittaja
