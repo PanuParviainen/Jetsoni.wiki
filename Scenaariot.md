@@ -9,7 +9,7 @@ Tämä kyseinen scenaario kuvastaa häkin tuontia kotiin ja sen käyttöönottam
 
 [Häkki kotona]
 (https://www.lucidchart.com/publicSegments/view/f2633f11-8218-4079-bb35-0271a39d2a42/image.png)
-![](https://www.lucidchart.com/publicSegments/view/f2633f11-8218-4079-bb35-0271a39d2a42/image.png)
+![](https://www.lucidchart.com/publicSegments/view/f80e2648-bc7b-49b0-9ba1-5aa4eedbf8e4/image.png)
 
 [Videopuhelu - scenaario](https://www.lucidchart.com/publicSegments/view/a8782cb3-6855-45f7-8781-98fd02ad8e24/image.png)
 ![](https://www.lucidchart.com/publicSegments/view/a8782cb3-6855-45f7-8781-98fd02ad8e24/image.png)
