@@ -19,8 +19,9 @@ Asiakas on ostanut tuotteen ja haluaa tuotteelleen tunnukset.
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+  * Asiakas on oastanut tuotteen ja haluaa käyttöönottaa tuotteen luomalla tunnukset. Ylläpito/Järjestelmä tietää tässä vaiheessa vain sen, että tuote on ostettu. Tarvitaan asiakkaalta tiedot tunnuksia varten. (Tunnukset tallennetaan palvelimelle,)
+
+Asiakas syöttää henk.koht. tiedot web-sivujen tai App.in kautta. Järjestelmä vastaan ottaa tiedot ja lähettää vahvistus pyynnön puhelimitse tai spositin kautta, kummin asiakas haluaa. Kun vahvistus on tehty tunnukset ovat aktiiviset henk.koht. tunnuksien avulla.
 
 ### Käyttötapauksen kuvaus
 
@@ -32,24 +33,26 @@ Matias Moilanen rekisteröityy palveluun sovelluksen kautta ja tiedot tallentuva
 
   * 3	Tietojen täyttäminen
 
+(P1,P2)
+  * 5	Tiedot tallennetaan palvelimelle ja lähetetään vahvistus sähköpostiin tai puhelimeen
 
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+  * 6	
 
 ### Poikkeukset
  
-   * P1	
+   * P1	Luodut tunnukset eivät toimi
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
+--> Pyydetään tunnuksien resetoiniti samaa reittiä missä tunnukset luotiin.
 
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
+   * P2 Tietojen poisto 
 
-  * P2	
-	
+--> Hoidetaan omatoimisesti PetCapsule sivustolla vahvistuksen kera. Lopullinen poisto tapahtuu automaattisesti vahvistuksen hyväksymisen jälkeen
+
+
+
 ### Lopputulos	
+
+T
 
 Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
 Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
