@@ -14,7 +14,8 @@ Tämä kyseinen scenaario kuvastaa häkin tuontia kotiin ja sen käyttöönottam
 [Videopuhelu - scenaario](https://www.lucidchart.com/publicSegments/view/fbe59ac2-6a79-4187-a8f0-af1d4d30a691/image.png)
 ![](https://www.lucidchart.com/publicSegments/view/fbe59ac2-6a79-4187-a8f0-af1d4d30a691/image.png)
 
-[Lisävarusteet](https://onedrive.live.com/redir?resid=34830D50F0F1DAF3!5192&authkey=!AJYxJangNChP4f0&ithint=file%2cpptx)
+[Lisävarusteet](https://onedrive.live.com/redir?resid=34830D50F0F1DAF3!5244&authkey=!AEsXYYnt28zwy34&ithint=file%2cpptx)
+![](https://onedrive.live.com/redir?resid=34830D50F0F1DAF3!5244&authkey=!AEsXYYnt28zwy34&ithint=file%2cpptx)
 
 
 POHJA:
