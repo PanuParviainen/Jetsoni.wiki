@@ -56,10 +56,10 @@ Jetsoni
 
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
+| Profiiliasiakastapaamiset | 13.1.2016 | 29.4.2016 |  | P3 |
 | Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
+| Esi-katselmointi | 25.2.2017 | 6.4.2016 | 17.4.2016 | P1 |
+| Vaatimusmäärittely luovutetaan |  |  | 29.4.2016 | P1 |
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
@@ -99,24 +99,33 @@ Tunnistetut asiakasprofiilit
 
 ## Sidosryhmäkartta (Stakeholder map)
 
-Narsuman - asiakas
-Jetsoni - toimittaja
+![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
 
+Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
+
+  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
+
+
 ## Palvelun osa-aluejako (Service Domain areas)
 
-Erilaiset tuoteversiot:
+Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
-  * Työpöytäversio - selain - chrome/opera/safari/ie/firefox
-  * Mobiiliversio - android/ios/windows
-  * Hallintapaneeli - rajoitettu 
-  * Tietokanta-palvelut - pilvi
-  * Käyttöliittymät - pilvi
-  * Autentikointi - sim-kortti/lemmikki
-  * Laskutus - kertamaksu + palvelut
+Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
+
+  * Työpöytäversio ?
+  * Mobiiliversio ?
+  * Kenttäversio  
+
+
+  * Hallintapaneeli ?
+  * Tietokanta-palvelut ?
+  * Käyttöliittymät ?
+  * Autentikointi ?
+  * Laskutus ?
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
@@ -124,46 +133,61 @@ Erilaiset tuoteversiot:
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
-**HAETAAN**
+* lorem ipsum
+* Blue Print-kuva ?
 
 
-### Asiakaspolku videopuhelu [asiakasprofiili_2] näkökulmasta
+### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
-**HAETAAN**
+* lorem ipsum
+* Blue Print-kuva ?
 
-### Asiakaspolku lisävarusteet [asiakasprofiili_3] näkökulmasta
+### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
-**HAETAAN**
+* lorem ipsum
+* Blue Print-kuva ?
 
-### Asiakaspolku valvonta/huolto [asiakasprofiili_4] näkökulmasta
-
-**HAETAAN**
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-**LISÄTÄÄN**
+  * Kirjataan tärkeimmät ominaisuudet
+  * Mitä ovat oleelliset ominaiduudet ?
+  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 ### Ominaisuus 1
 
-*LISÄÄ*
+  * Kuvaus
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
 
 ### Ominaisuus 2
 
-*LISÄÄ*
+  * Kuvaus
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
 
 ### Ominaisuus 3
 
-*LISÄÄ*
+  * Kuvaus
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Prototyyppi näkymä?
+  * Testauksessa huomioitavaa
 
 ### Ominaisuus 4
 
-*LISÄÄ*
+  * Kuvaus
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Prototyyppi näkymä?
+  * Testauksessa huomioitavaa
 
 ## Käyttötapaukset
 
 ### Tärkeimmät käyttötapaukset kuvana
 
-*LISÄÄ*
 ![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
 
 ### Käyttötapaus 1
