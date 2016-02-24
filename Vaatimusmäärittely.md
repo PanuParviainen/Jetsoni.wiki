@@ -59,7 +59,7 @@ Jetsoni
 | Profiiliasiakastapaamiset | 13.1.2016 | 29.4.2016 |  | P3 |
 | Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
 | Esi-katselmointi | 25.2.2017 | 6.4.2016 | 17.4.2016 | P1 |
-| Vaatimusmäärittely luovutetaan |  |  | 29.4.2016 | P1 |
+| Vaatimusmäärittely luovutetaan |  | 29.4.2016 |  | P1 |
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
