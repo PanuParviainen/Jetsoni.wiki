@@ -154,12 +154,60 @@ Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+# Ominaisuus 1 Videopuhelu
+
+* Ominaisuuden vastuuhenkilö: Petteri Virtanen
+* Status Hyväksytty
+
+### Kuvaus
+
+Asiakas on ostanut ja käyttöönottanut PetCapsule järjestelmän. Hänellä on lisävarusteena videopuhelu ominaisuus.
+
+
+### Käyttötapaukset (Use Cases)
+
+Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+
+* [Use Case 1](link to use case)
+* [Use Case 1](link to use case)
+
+
+### Alustavat käyttäjätarinat (User Storys)
+
+* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
+* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+#3
+
+### Käyttöliittymänäkymä/mock
+
+![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+
+
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
+* Tervehdysviesti on pääkäyttäjän muokattavissa
+
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
+* Uuden tervehdysviestin generointi saa kestää < 0.5 s
+* 
+
+### Ominaisuuteen liittyvät rajaukset
+
+* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+
+
+### Testauksessa huomioitavaa:
+
+* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+* 
+
+
+### Aikataulu/Roadmap
+
+
 
 ### Ominaisuus 2
 
