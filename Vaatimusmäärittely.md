@@ -125,7 +125,6 @@ Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
   * Mobiiliversio ?
   * Kenttäversio  
 
-ohjelmiston osa-alueita/lohkoja?
 
   * Hallintapaneeli ?
   * Tietokanta-palvelut ?
