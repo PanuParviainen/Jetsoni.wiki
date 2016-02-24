@@ -116,16 +116,13 @@ Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
 Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
-
-
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+  * Työpöytäversio - windows/linux
+  * Mobiiliversio - android/ios/windows
+  * Hallintapaneeli - rajoitettu 
+  * Tietokanta-palvelut - pilvi
+  * Käyttöliittymät - pilvi
+  * Autentikointi - sim-kortti/lemmikki
+  * Laskutus - kertamaksu + palvelut
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
@@ -133,61 +130,46 @@ Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+**HAETAAN**
 
 
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
+### Asiakaspolku videopuhelu [asiakasprofiili_2] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+**HAETAAN**
 
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+### Asiakaspolku lisävarusteet [asiakasprofiili_3] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+**HAETAAN**
 
+### Asiakaspolku valvonta/huolto [asiakasprofiili_4] näkökulmasta
+
+**HAETAAN**
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
+**LISÄTÄÄN**
 
 ### Ominaisuus 1
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+*LISÄÄ*
 
 ### Ominaisuus 2
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+*LISÄÄ*
 
 ### Ominaisuus 3
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+*LISÄÄ*
 
 ### Ominaisuus 4
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+*LISÄÄ*
 
 ## Käyttötapaukset
 
 ### Tärkeimmät käyttötapaukset kuvana
 
+*LISÄÄ*
 ![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
 
 ### Käyttötapaus 1
