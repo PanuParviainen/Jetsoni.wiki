@@ -20,23 +20,27 @@ Julkinen
 ### Oikeudet
 
 Jetsoni
+Narsuman
+
 
 
 ## Sisältö
 
-**tulossa**
+Petcapsule tuotteena toimii obu(tietokone) ja mahdolliset lisälaitteet. Tässä dokumentissa käydään läpi tuotteen suunnittelua.
 
 
 ## Johdatus
 
-  * Mikä on tämän dokumentin tehtävä? 
+  * Dokumentin tehtävänä on yksioikoisesti ja selkeästi ilmaisemaan tietoja tuotteen testauksesta ja suunnittelusta ja näiden menetetmistä 
   * Mihin se liittyy ? 
-  * Tärkeätä tietää
+Tämä dokumentti on 
+  * Tuote on suunniteltu asteella joten saatavuus on vielä heikko. 
   * Oleellista lukijalle ?
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
   * Mitä määritetyltä palvelulta odotetaan? lyhyesti
+
   * Asiakastarina
 
 ### Tilaaja
