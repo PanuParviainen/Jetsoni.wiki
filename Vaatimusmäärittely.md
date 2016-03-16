@@ -116,7 +116,8 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
+PetCapsule ohjelmisto käytetään pääasiallisesti mobiililaitteella mikä mahdollistaa nopean kummunikoinnin omalle lemmikille. Ohjelmisto on suunnitteilla. 
+Ohjelmistosta tulee olemaan yksinkertaisen toimiva.
 
 Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
@@ -134,11 +135,15 @@ Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
+Palvelun ylläpito ja asiakkaan sitouttaminen. Asiakas tulee käyttämään tuotetta jatkuvasti, eikä kertaluontoisesti. 
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
+### Asiakaspolku käytöönotto [Matias Moilanen ja Mauri] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+
+* Tässä asiakaspolku vaiheessa käytämme Matias Moilasen asiakaspersoonaa esimerkkinä tuotteen onnistuneena käyttöönottona.
+* Sekä valitsimme mahdollisen epäonnistuneen tilanteen asiakaspersoona Maurin avulla.
+
+* ![](https://www.lucidchart.com/publicSegments/view/e34246d7-1ee2-41b0-8917-5eac4ea838f6/image.png)
 
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
@@ -155,7 +160,10 @@ Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
   * Kirjataan tärkeimmät ominaisuudet
+PetCapsulen tärkeimpinä ominaisuuksina on asiakkaan vaivaton kommunikointi omalle rakkaalle lemmikille etänä videopuhelun avulla. Videopuhelun kautta asiakas näkee miten lemmikillä menee ja asiakas voi täten seurata lemmikkinsä tekemisiä ja palkita niitä mahdollisilla herkuilla.
+Tavoite on, että kummunikointi hoituu mahdollisimman saumattomasti. Tavoite on myös täyttää lemmikin tarpeet kun lemmikin omistaja ei ole paikalla.
   * Mitä ovat oleelliset ominaiduudet ?
+Oleellisimpana ominaisuutena pidämme videopuhelua sekä OBU:n toimista. Näin ollen asiakas tulee käyttämään tuotetta jatkossa ja tämä mahdollisesti tuottaa tuloja jotka ovat tärkeitä toiminnan jatkumisen kannalta
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 
@@ -167,13 +175,14 @@ Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 ### Kuvaus
 
 Asiakas on ostanut ja käyttöönottanut PetCapsule järjestelmän. Hänellä on lisävarusteena videopuhelu ominaisuus.
+Lemmikin omistaja haluaa ottaa yhteyden esimerkiksi kotiin omalle lemmikki apinalleen ja toivoo samalla, että apina olisi onnellinen myös Asiakkaan poissaollessaan
 
 
 ### Käyttötapaukset (Use Cases)
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](link to use case)
+![](https://www.lucidchart.com/publicSegments/view/a08ac484-4512-4364-a1f7-ce7cfffcb008/image.png)
 * [Use Case 1](link to use case)
 
 
@@ -190,13 +199,14 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
+* Asiakaalla/käyttäjällä on näkyvissä videopuhelun aikana tulisi näkyä seuraavat painikkeet:
+puhelun sulkeminen, herkun antaminen(lisävaruste), veden lisäys sekä ääniyhteys. Mobiililaitteen välityksellä.
 * Tervehdysviesti on pääkäyttäjän muokattavissa
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Uuden tervehdysviestin generointi saa kestää < 5 s
+* Painikkeet tulee olla selkeät, mutta ne eivät saa peittää videopuhelun kuvaa
 
 ### Ominaisuuteen liittyvät rajaukset
 
@@ -211,7 +221,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Aikataulu/Roadmap
 
-
+Viimeiset testaukset valmiita aikana xx.xx.xxxx
 
 ### Ominaisuus 2
 
