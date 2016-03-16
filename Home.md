@@ -9,6 +9,8 @@
 || [Lasse](https://github.com/Kivikla/)
 || [Panu](https://github.com/PanuParviainen/) ||
 
+https://www.fluidui.com/editor/live/preview/p_CVveefmkTcIthEMUdSsFhCCW1qq9en0D.1458131682259
+
 || [Kurssin sivut](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing) ||
 [Vaatimusmäärittely pohja](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-pohja.md) ||
 [Vaatimusmäärittely esimerkki](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-esimerkki.md)
