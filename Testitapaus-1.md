@@ -2,11 +2,11 @@
 
   * Testitapauksen suunnittelija: NarsuMan
   * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 24.3.2016
+  * Luontipvm : 23.3.2016
 
 ### Päivityshistoria
 
-* versio 0.1 - 24.3.2016 - Petteri Virtanen K2267 - testitapaus luotu
+* versio 0.1 - 23.3.2016 - Petteri Virtanen K2267 - testitapaus luotu
 
 ### Testin kuvaus
 
@@ -16,14 +16,13 @@ esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle 
 
 ### Testin tavoite
 
-Tavoite selvittää, että voiko asiakas luoda ongelmatilanteen kirjautumistilanteessa.
-Tavoitteena on testata kirjautumisen nopeus. Normaali tilanteissa sekä ruuhka tilanteissa.
-Mittaus tehdään käyttäjärajapinnasta.
+Tavoite selvittää, että voiko asiakas luoda ongelmatilanteen kirjautumistilanteessa tai uloskirjautumistilanteessa.
+Tapaukseen vaikuttavien ulkoisten tekijöiden merkitys, kuten ruuhka.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
+  * Vaatimus: [REQIDXXX]() Asiakkaan kirjautuminen palveluun saa kestää normaalisti korkeintaan (4) sekuntia, sekä uloskirjautuminen   
+  * Käyttötapaus: [](https://github.com/PanuParviainen/Jetsoni/wiki/K%C3%A4ytt%C3%B6tapaus-Tunnukset)
   * Ominaisuus: [XXXXX]()
 
 ### Alkutilanne (Pre-state): 
