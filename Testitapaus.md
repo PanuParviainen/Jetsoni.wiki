@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TCID1234 PetCapsule
 
   * Testitapauksen suunnittelija: NarsuMan
   * Testitapauksen hyväksyjä: Tarhytti
@@ -12,10 +12,12 @@
 
 ### Testin kuvaus
 
+Sisään kirjautumisen sekä ulos kirjautumisen tulee olla alle 4 sekunttia.
 esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
 
 ### Testin tavoite
 
+Tavoitteena on testata kirjautumisen nopeus. Normaali tilanteissa sekä ruuhka tilanteissa
 esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
 
 ### Linkit
