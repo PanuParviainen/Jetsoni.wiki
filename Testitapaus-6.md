@@ -1,4 +1,4 @@
-### Testitapaus 1  : TCID1234 PetCapsule
+### Testitapaus 1  : TCID1234 PetCapsule Rekisteröityminen
 
   * Testitapauksen suunnittelija: NarsuMan
   * Testitapauksen hyväksyjä: Tarhytti
@@ -10,14 +10,12 @@
 
 ### Testin kuvaus
 
-Sisään kirjautumisen sekä ulos kirjautumisen tulee olla alle 4 sekunttia.
-Voidaanko kirjata loppukäyttäjä ulos ylläpidon tunnuksilla?
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Rekisteröityminen tulee onnistua käyttäen Facbook tunnuksia. Tämän tulee kestää maksimissaan 1 minuutin.
+Tarkistetaan salasanassa erikoismerkkien toiminta.
 
 ### Testin tavoite
 
-Tavoite selvittää, että voiko asiakas luoda ongelmatilanteen kirjautumistilanteessa tai uloskirjautumistilanteessa.
-Tapaukseen vaikuttavien ulkoisten tekijöiden merkitys, kuten ruuhka.
+Tavoitteena saada aikaseksi nopeakirjautuminen
 
 ### Linkit
 
