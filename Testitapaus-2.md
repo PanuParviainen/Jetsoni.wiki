@@ -22,13 +22,13 @@ Testin tavoitteena on testata videopuhelun yhteyden muodostamista erilaisissa ve
 
 ### Linkit:
 
-  **Vaatimusmäärittely:** https://github.com/PanuParviainen/Jetsoni/wiki/Vaatimusm%C3%A4%C3%A4rittely 
+  ***Vaatimusmäärittely:*** https://github.com/PanuParviainen/Jetsoni/wiki/Vaatimusm%C3%A4%C3%A4rittely 
 
 
-  **Käyttötapaus:** Seuraavan linkin takaa (käyttötapaus 2): https://github.com/PanuParviainen/Jetsoni/wiki/kayttotapaus 
+  ***Käyttötapaus:*** Seuraavan linkin takaa (käyttötapaus 2): https://github.com/PanuParviainen/Jetsoni/wiki/kayttotapaus 
 
 
-  **Ominaisuus:** **SPECSIT**
+  ***Ominaisuus:*** **SPECSIT**
 
 ### Alkutilanne: 
 
@@ -43,7 +43,7 @@ Testin tavoitteena on testata videopuhelun yhteyden muodostamista erilaisissa ve
 
 Toistetaan seuraavat testiaskeleet palvelun seuraavilla kuormitusasteilla 30%,40%,50%,60%,70%,80%
 
- 1. Aseta palvelun kuormitus
+ 1. Asetetaan palvelun kuormitus
  2. Mitataan yhdistämiseen kuluva aika
  3. Testataan uudestaan
 
