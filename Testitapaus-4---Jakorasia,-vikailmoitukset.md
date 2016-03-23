@@ -1,4 +1,4 @@
-### Testitapaus 4 - Jakorasia & Tuki  : TCID1234 PetCapsule
+### Testitapaus 4 - Jakorasia, vikailmoitukset  : TCID1234 PetCapsule
 [Jakorasia - Tuotteen esittely](https://onedrive.live.com/view.aspx?resid=34830D50F0F1DAF3!5244&ithint=file%2cpptx&app=PowerPoint&authkey=!AEsXYYnt28zwy34)
 
   * Testitapauksen suunnittelija: NarsuMan
