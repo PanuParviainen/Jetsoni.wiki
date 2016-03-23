@@ -34,9 +34,11 @@ GPS-paikannin kiinnitetty eläimen kaulapantaan, Tunnukset petCapsuleen luotu, P
 
 esim
 Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Viedään eläin ulos 
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+ 1. Viedään eläin ulos jonkin matkan päähän puhelimesta jolla PetCapsule-sovellusta ohjataan 
+ 2. Kytketään puhelimen PetCapsule-sovelluksesta GPS-paikannus päälle
+ 3. Paikannetaan eläin
+ 4. Mennään eläimen luokse
+ 5. Kytketään GPS-paikannus pois päältä
 
 ### Huomioitava testin aikana
 
