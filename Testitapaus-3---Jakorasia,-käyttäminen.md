@@ -37,14 +37,13 @@ Tuote on asennettuna ja valmiina käyttöön, jonka jälkeen lemmikki jää yksi
 ### Testiaskeleet (Test Steps)
 
 Asenna laite:
-1) Laita laitteeseen ruokaa kolmen aterian verran.
-2) Laita laitteeseen vettä neljän annoksen verran.
-3) Laita laitteeseen kolme makupalaa.
+1) Laita laitte täyteen ruokaa.
+2) Laita laitte täyteen vettä.
+3) Laita laitte täyteen makupaloja.
 4) Astu viereiseen huoneeseen ja kokeile antaa lemmikillesi ruokaa, vettä ja makupala suorilla käskyillä selaimesta ja sitten puhelimesta.
 5) Aseta ajastus ruuan ja juoman antamiselle selaimella.
 6) Muuta ajastuksen aikaa puhelimella ja lisää makupalan ajastus.
 7) Laita puhelimella uudet ajastukset kaikelle siten, että kaikkia jaetaan vähintään 4 kertaa (ajoilla ei väliä, itse saat valita testin keston).
-8) Tarkista, että saat virheilmoitukset selaimelle ja varsinkin puhelimeen.
 
 ### Huomioitava testin aikana
 -Testi kannattaa suorittaa lemmikin läsnäollessa, siten että itse et ole lemmikin läheisyydessä, jotta näet miten lemmikki suhtautuu Jakorasiaan ja sen toimintaan.
