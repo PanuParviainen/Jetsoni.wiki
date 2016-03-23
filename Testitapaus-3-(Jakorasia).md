@@ -1,4 +1,4 @@
-estitapaus 1 : TCID1234 PetCapsule
+Testitapaus 1 : TCID1234 PetCapsule
 
 Testitapauksen suunnittelija: NarsuMan
 Testitapauksen hyväksyjä: Tarhytti
