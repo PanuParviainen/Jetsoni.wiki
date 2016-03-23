@@ -18,6 +18,9 @@ Kokeessa testaamme Jakorasian ominaisuuksien käyttöä selaimella ja puhelimell
 - Ruuan jakaminen
 - Juoman jakaminen
 - Makupalan antaminen
+- Ilmoitukset toiminnasta
+- Ilmoitukset vikatilanteissa
+
 
 ### Testin tavoite
 
