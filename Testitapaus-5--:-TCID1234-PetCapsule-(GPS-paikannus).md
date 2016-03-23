@@ -1,4 +1,4 @@
-### Testitapaus 1  : TCID1234 PetCapsule (GPS-paikannus)
+### Testitapaus 5  : TCID1234 PetCapsule (GPS-paikannus)
 
   * Testitapauksen suunnittelija: Lasse Kivikäs
   * Testitapauksen hyväksyjä: Tarhytti
