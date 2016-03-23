@@ -5,4 +5,4 @@
 - || Testitapaus 3 (https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-3-Jakorasia)
 - || Testitapaus 4 (https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-4---Jakorasia,-vikailmoitukset)
 - || Testitapaus 5 (https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-5)
-- || (https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-6)
+- || Testitapaus 6 (https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-6)
