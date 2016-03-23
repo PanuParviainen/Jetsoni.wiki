@@ -1,0 +1,56 @@
+### Testitapaus 1  : TCID1234 PetCapsule (GPS-paikannus)
+
+  * Testitapauksen suunnittelija: Lasse Kivikäs
+  * Testitapauksen hyväksyjä: Tarhytti
+  * Luontipvm : 23.3.2016
+
+### Päivityshistoria
+
+* versio 0.1 - 24.3.2016 - Lasse Kivikäs K2557 - testitapaus luotu
+
+### Testin kuvaus
+
+GPS-paikannuksen pitää pystyä määrittämään eläimen sijainti 10 metrin tarkkuudella.
+GPS-yhteyden pitää muodostua paikantimeen 15 sekunnin kuluessa.
+Voiko ylläpito seurata asiakkaiden GPS-paikannusta?
+
+### Testin tavoite
+
+Tavoitteena on selvittää, toimiiko GPS-paikannus tarpeeksi nopeasti. 
+Tavoitteena on myös selvittää GPS-paikannuksen tarkkuus.
+Mittaus tehdään käyttäjärajapinnasta.
+
+### Linkit
+
+  * Vaatimus: [REQID12072]() Asiakkaan GPS-yhteyden pitää muodostua 15 sekunnin kuluessa.   
+  * Käyttötapaus: [UC12345]()
+  * Ominaisuus: [XXXXX]()
+
+### Alkutilanne (Pre-state): 
+
+GPS-paikannin kiinnitetty eläimen kaulapantaan, Tunnukset petCapsuleen luotu, PetCapsule-ohjelma avattu puhelimesta
+
+### Testiaskeleet (Test Steps)
+
+esim
+Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
+ 1. Viedään eläin ulos 
+ 2. Mittaa kirjaantumiseen kuluva aika
+ 3. Kirjaudu ulos palvelusta
+
+### Huomioitava testin aikana
+
+esim
+ * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
+ * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
+ * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+
+### Testin lopputilanne (End-State)
+
+esim.
+ - Jokainen kirjaantuminen onnistui
+
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
+
+PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
+FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
