@@ -2,7 +2,7 @@
 
   * Testitapauksen suunnittelija: JetSon
   * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 23.03.2016
+  * Luontipäivämäärä : 23.03.2016
 
 ### Päivityshistoria:
 
