@@ -2,23 +2,23 @@
 
   * Testitapauksen suunnittelija: NarsuMan
   * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Luontipvm : 24.3.2016
 
 ### Päivityshistoria
 
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* versio 0.1 - 24.3.2016 - Petteri Virtanen K2267 - testitapaus luotu
 
 ### Testin kuvaus
 
 Sisään kirjautumisen sekä ulos kirjautumisen tulee olla alle 4 sekunttia.
+Voidaanko kirjata loppukäyttäjä ulos ylläpidon tunnuksilla?
 esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
 
 ### Testin tavoite
 
-Tavoitteena on testata kirjautumisen nopeus. Normaali tilanteissa sekä ruuhka tilanteissa
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Tavoite selvittää, että voiko asiakas luoda ongelmatilanteen kirjautumistilanteessa.
+Tavoitteena on testata kirjautumisen nopeus. Normaali tilanteissa sekä ruuhka tilanteissa.
+Mittaus tehdään käyttäjärajapinnasta.
 
 ### Linkit
 
