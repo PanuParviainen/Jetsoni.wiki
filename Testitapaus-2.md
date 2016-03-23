@@ -54,6 +54,6 @@ Toistetaan seuraavat testiaskeleet palvelun seuraavilla kuormitusasteilla 30%,40
 
 ### Testin tulos (Hyväksytty/Hylätty):
 
-***HYVÄKSYTTY*** Yhdistämiseen kului aikaa =< 60 sekuntia
+***HYVÄKSYTTY*** - Yhdistämiseen kului aikaa =< 60 sekuntia
 
-***HYLÄTTY*** Yhdistämiseen kului aikaa  > 60 sekuntia
+***HYLÄTTY*** - Yhdistämiseen kului aikaa  > 60 sekuntia
