@@ -4,5 +4,5 @@
 || [FluidUI-Editori](https://www.fluidui.com/editor/live/preview/p_CVveefmkTcIthEMUdSsFhCCW1qq9en0D.1458730811263)
 
 
-
-![Kuvakaappaus]https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true
+[](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true)
+![](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true)
