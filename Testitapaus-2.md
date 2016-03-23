@@ -1,56 +1,57 @@
-### Testitapaus 2  : TCID1234 PetCapsule
+### Testitapaus 2  : TestID2_2332016 PetCapsule - Videopuhelu
 
-  * Testitapauksen suunnittelija: NarsuMan
+  * Testitapauksen suunnittelija: JetSon
   * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Luontipvm : 23.03.2016
 
-### Päivityshistoria
+### Päivityshistoria:
 
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* versio 0.1 - 23.03..2015 - JetSon - testitapaus luotu
 
-### Testin kuvaus
+### Testin kuvaus:
 
-Sisään kirjautumisen sekä ulos kirjautumisen tulee olla alle 4 sekunttia.
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Videopuhelun yhdistäminen tulee kestää alle 60 sekunttia, muuten yhteys epäonnistuu ja yhdistämistä on yritettävä uudestaan.
 
-### Testin tavoite
 
-Tavoitteena on testata kirjautumisen nopeus. Normaali tilanteissa sekä ruuhka tilanteissa
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+### Testin tavoitteena:
 
-### Linkit
+Testin tavoitteena on testata videopuhelun yhteyden muodostamista erilaisissa verkon kuormitustilanteissa. Testauksessa huomioon otetaan erityisesti videopuhelun yhdistäminen normaaleissa verkon kuomitustilanteissa sekä ruuhkatilanteissa.
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
 
-### Alkutilanne (Pre-state): 
+### Linkit:
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+  * Vaatimus: **TÄHÄN SE VAATIMUSMÄÄRITTELYN LINKKI** 
+  * Käyttötapaus: **TÄHÄN SE USECASEN LINKKI**
+  * Ominaisuus: ** SPECSIT**
 
-### Testiaskeleet (Test Steps)
+### Alkutilanne: 
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
+- Palvelu saavutettavissa
+- Sisäänkirjautuminen onnistuu
+- Kuormitusgeneraattori asennettu
+- Asiakastunnus luotu
+- Yhteys kunnossa
+- Yhdistämiseen kuluvan ajan mittaus mahdollista
+
+### Testiaskeleet:
+
+Toistetaan seuraavat testiaskeleet palvelun seuraavilla kuormitusasteilla 30%,40%,50%,60%,70%,80%
+
  1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+ 2. Mitataan yhdistämiseen kuluva aika
+ 3. Testataan uudestaan
 
-### Huomioitava testin aikana
+### Huomioon otetaan testin aikana:
 
 esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioitavaa:* Kirjautumisen aikana näytössä kiertävä kuvake
+ * *Huomioitavaa:* Kuva ilmestyy välittömästi kun yhteys luotu
 
-### Testin lopputilanne (End-State)
+### Testaamisen lopputilanne:
 
-esim.
- - Jokainen kirjaantuminen onnistui
+ Testaamisen lopptilanteessa jokainen yhdistäminen onnistui, myös verkon ruuhkatilanteissa.
 
-### Testin "tuomio"/tulos (Pass/Fail Criteria):
+### Testin tulos (Hyväksytty/Hylätty):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+HYVÄKSYTTY Yhdistämiseen kului aikaa =< 60 sekuntia
+HYLÄTTY Yhdistämiseen kului aikaa  > 60 sekuntia
