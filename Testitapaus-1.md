@@ -49,5 +49,7 @@ Jokainen ulos -ja sisäänkirjautuminen onnistuu alle 4 sekunnissa. Ilman ongelm
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS Kirjaantumiseen kului aikaa =< 4 sekuntia
-
+PASS Uloskirjaantumiseen kului aikaa =< 4 sekuntia
+___________________________________________________________
 FAIL Kirjaantumiseen kului aikaa  > 4 sekuntia
+FAIL Uloskirjaantumiseen kului aikaa =< 4 sekuntia
