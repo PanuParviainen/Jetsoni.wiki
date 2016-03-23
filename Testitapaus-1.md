@@ -22,7 +22,7 @@ Tapaukseen vaikuttavien ulkoisten tekijöiden merkitys, kuten ruuhka.
 ### Linkit
 
   * Vaatimus: [REQIDXXX]() Asiakkaan kirjautuminen palveluun saa kestää normaalisti korkeintaan (4) sekuntia, sekä uloskirjautuminen   
-  * Käyttötapaus: [](https://www.lucidchart.com/publicSegments/view/d97b7ed5-3cc2-4b69-93ea-21926df86b7b/image.png)
+  * Käyttötapaus: ![](https://www.lucidchart.com/publicSegments/view/d97b7ed5-3cc2-4b69-93ea-21926df86b7b/image.png)
 
 
 ### Alkutilanne (Pre-state): 
