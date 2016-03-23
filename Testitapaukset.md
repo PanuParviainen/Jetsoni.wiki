@@ -1,3 +1,7 @@
+|| Testitapaus 1 (https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-1)
+
+
+
 ### Testitapaus ID  : TCID1234 PetCapsule
 
   * Testitapauksen suunnittelija: NarsuMan
