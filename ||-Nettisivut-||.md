@@ -11,7 +11,7 @@
 
 [](https://github.com/PanuParviainen/Jetsoni/blob/master/Etusivu%20-%20Kirjauduttu.PNG?raw=true)
 ![](https://github.com/PanuParviainen/Jetsoni/blob/master/Etusivu%20-%20Kirjauduttu.PNG?raw=true)
-***Etusivu kun käyttäjä kirjautunut***
+***Etusivu, kun käyttäjä kirjautunut***
 
 []()
 ![]()
