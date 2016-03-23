@@ -13,18 +13,13 @@
 
 ### Testin kuvaus
 
-Kokeillaan lisäominaisuuksia ajastuksella ja ilman ajastusta.
-Kokeessa testaamme Jakorasian ominaisuuksien käyttöä selaimella ja puhelimella.
-- Ruuan jakaminen
-- Juoman jakaminen
-- Makupalan antaminen
-- Ilmoitukset toiminnasta
-- Ilmoitukset vikatilanteissa
+Testataan laitteen ja tuen toimintaa tilanteissa, joissa ilmenee laitteelle epänormaali tilanne, eli ongelma.
 
 
 ### Testin tavoite
 
-Testin tavoitteena on nähdä, että palvelujen toiminta on luetettavaa ja nopeaa. Vian ilmetessä käyttäjälle pitäisi tulla ilmoitus viasta/ongelmasta, jota käyttäjä ei voi vahingossakaan sivuuttaa.
+Testin tavoitteena on nähdä, että ongelmatilanteet ovat ratkaistavissa.
+
 
 ### Linkit
 
@@ -37,19 +32,18 @@ Tuote on asennettuna ja valmiina käyttöön, jonka jälkeen lemmikki jää yksi
 ### Testiaskeleet (Test Steps)
 
 Asenna laite:
-1) Laita laitteeseen ruokaa kolmen aterian verran.
-2) Laita laitteeseen vettä neljän annoksen verran.
-3) Laita laitteeseen kolme makupalaa.
-4) Astu viereiseen huoneeseen ja kokeile antaa lemmikillesi ruokaa, vettä ja makupala suorilla käskyillä selaimesta ja sitten puhelimesta.
-5) Aseta ajastus ruuan ja juoman antamiselle selaimella.
-6) Muuta ajastuksen aikaa puhelimella ja lisää makupalan ajastus.
-7) Laita puhelimella uudet ajastukset kaikelle siten, että kaikkia jaetaan vähintään 4 kertaa (ajoilla ei väliä, itse saat valita testin keston).
-8) Tarkista, että saat virheilmoitukset selaimelle ja varsinkin puhelimeen.
+1) Laita laitteeseen yksi ruoka-annos.
+2) Laita laitteeseen yksi makupala.
+3) Laita laitteeseen yksi juoma-annos.
+4) Laita ajastukset pitkälle ajalle 2 annokselle. Sinun pitäisi saada nyt varoitus, ettei tavara laitteessa riitä.
+5) Poista ajastukset
+6) Estä laitteen ruokajakelun luukun aukeaminen. Kokeile sitten antaa lemmikille ruokaa suoraan selaimelta. Sinun pitäisi saada selaimelle ja puhelimeen varoitusviesti, ettei luukku aukea.
+7) Tee sama makupalojen kanssa.
+8) Tuki vedenjakelu tai laita vesi pois päältä. Kokeile sitten antaa lemmikille vettä suoraan selaimelta. Sinun pitäisi saada selaimelle ja puhelimeen varoitusviesti, ettei vesi ole saatavilla.
+9) Ota laitteesta virrat pois päältä. Sinulle pitäisi tulla ilmoitus puhelimeen ja selaimeen heti, ettei laitteeseen saada yhteyttä.
 
 ### Huomioitava testin aikana
--Testi kannattaa suorittaa lemmikin läsnäollessa, siten että itse et ole lemmikin läheisyydessä, jotta näet miten lemmikki suhtautuu Jakorasiaan ja sen toimintaan.
--Kaikesta mitä tapahtuu, oli ajastus tai ei, niin tulee asianmukaiset ilmoitukset käyttäjälle.
-
+Vikailmoitusten tulemiseen ei saisi mennä kauempaa kuin 3 sekuntia jokaisen virheen sattuessa! 
 
 ### Testin lopputilanne (End-State)
 
