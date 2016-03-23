@@ -45,7 +45,6 @@ Toistetaan seuraavat testiaskeleet palvelun seuraavilla kuormitusasteilla 30%,40
 
 ### Huomioon otetaan testin aikana:
 
-esim
  * *Huomioitavaa:* Kirjautumisen aikana näytössä kiertävä kuvake
  * *Huomioitavaa:* Kuva ilmestyy välittömästi kun yhteys luotu
 
