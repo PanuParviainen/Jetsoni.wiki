@@ -1,12 +1,14 @@
 ### Testitapaus 2  : TestID2_2332016 PetCapsule - Videopuhelu
 
   ***Testitapauksen suunnittelija:*** JetSon
+
   ***Testitapauksen hyväksyjä:*** Tarhytti
+
   ***Luontipäivämäärä:*** 23.03.2016
 
 ### Päivityshistoria:
 
-* versio 0.1 - 23.03..2015 - JetSon - testitapaus luotu
+  ***versio 0.1*** 23.03.2016 - JetSon - testitapaus luotu
 
 ### Testin kuvaus:
 
