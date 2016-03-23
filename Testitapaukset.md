@@ -2,6 +2,6 @@
 
 - || Testitapaus 1 (https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-1)
 - || Testitapaus 2 (https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-2)
-
+- || Testitapaus 3 (https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-3-(Jakorasia))
 
 
