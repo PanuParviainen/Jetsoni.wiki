@@ -4,5 +4,4 @@
 - || Testitapaus 2 (https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-2)
 - || Testitapaus 3 (https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-3-Jakorasia)
 - || Testitapaus 4 (https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-4---Jakorasia-&-Tuki)
-
-
+- || Testitapaus 5 (https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-5--:-TCID1234-PetCapsule-%28GPS-paikannus%29)
