@@ -20,9 +20,11 @@ Testin tavoitteena on testata videopuhelun yhteyden muodostamista erilaisissa ve
 
 ### Linkit:
 
-  * Vaatimus: **TÄHÄN SE VAATIMUSMÄÄRITTELYN LINKKI** 
-  * Käyttötapaus: Seuraavan linkin takaa käyttötapaus 2: https://github.com/PanuParviainen/Jetsoni/wiki/kayttotapaus 
-  * Ominaisuus: ** SPECSIT**
+  **Vaatimusmäärittely:** https://github.com/PanuParviainen/Jetsoni/wiki/Vaatimusm%C3%A4%C3%A4rittely 
+
+  ** Käyttötapaus:** Seuraavan linkin takaa (käyttötapaus 2): https://github.com/PanuParviainen/Jetsoni/wiki/kayttotapaus 
+
+  ** Ominaisuus:** **SPECSIT**
 
 ### Alkutilanne: 
 
