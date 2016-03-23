@@ -13,45 +13,41 @@
 
 ### Testin kuvaus
 
-Sisään kirjautumisen sekä ulos kirjautumisen tulee olla alle 4 sekunttia.
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Kokeillaan lisäominaisuuksia ajastuksella ja ilman ajastusta.
+Kokeessa testaamme Jakorasian ominaisuuksien käyttöä selaimella ja puhelimella.
+- Ruuan jakaminen
+- Juoman jakaminen
+- Makupalan antaminen
 
 ### Testin tavoite
 
-Tavoitteena on testata kirjautumisen nopeus. Normaali tilanteissa sekä ruuhka tilanteissa
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Testin tavoitteena on nähdä, että palvelujen toiminta on luetettavaa ja nopeaa. Vian ilmetessä käyttäjälle pitäisi tulla ilmoitus viasta/ongelmasta, jota käyttäjä ei voi vahingossakaan sivuuttaa.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+[Tuoetteen esittely](https://onedrive.live.com/view.aspx?resid=34830D50F0F1DAF3!5244&ithint=file%2cpptx&app=PowerPoint&authkey=!AEsXYYnt28zwy34)
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+Tuote on asennettuna ja valmiina käyttöön, jonka jälkeen lemmikki jää yksinään laitteen kanssa kotiin. Ruokaa, makupaloja ja juotavaa on saatavilla.
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+Asenna laite:
+1) Laita laitteeseen ruokaa kolmen aterian verran.
+2) Laita laitteeseen vettä neljän annoksen verran.
+3) Laita laitteeseen kolme makupalaa.
+4) Astu viereiseen huoneeseen ja kokeile antaa lemmikillesi ruokaa, vettä ja makupala suorilla käskyillä selaimesta ja sitten puhelimesta.
+5) Aseta ajastus ruuan ja juoman antamiselle selaimella.
+6) Muuta ajastuksen aikaa puhelimella ja lisää makupalan ajastus.
+7) Laita puhelimella uudet ajastukset kaikelle siten, että kaikkia jaetaan vähintään 4 kertaa (ajoilla ei väliä, itse saat valita testin keston).
+8) Tarkista, että saat virheilmoitukset selaimelle ja varsinkin puhelimeen.
 
 ### Huomioitava testin aikana
+-Testi kannattaa suorittaa lemmikin läsnäollessa, siten että itse et ole lemmikin läheisyydessä, jotta näet miten lemmikki suhtautuu Jakorasiaan ja sen toimintaan.
+-Kaikesta mitä tapahtuu, oli ajastus tai ei, niin tulee asianmukaiset ilmoitukset käyttäjälle.
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
 
 ### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen kirjaantuminen onnistui
-
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
-
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
