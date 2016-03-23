@@ -32,8 +32,7 @@ GPS-paikannin kiinnitetty eläimen kaulapantaan, Tunnukset petCapsuleen luotu, P
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
+Toista seuraavat testiaskeleet n. 100 metrin, n. 500 metrin ja n. 1000 metrin etäisyyksillä.
  1. Viedään eläin ulos jonkin matkan päähän puhelimesta jolla PetCapsule-sovellusta ohjataan 
  2. Kytketään puhelimen PetCapsule-sovelluksesta GPS-paikannus päälle
  3. Paikannetaan eläin
@@ -42,15 +41,13 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+- Varmistetaan ettei GPS-yhteys katkea paikannuksen aikana
+- Varmistetaan ohjelman pysyminen auki vaikka puhelimet näyttö suljetaan
+- Varmistetaan äänimerkin kuuluvuus kun lähestytään 50 metrin päähän paikannettavasta kohteesta.
 
 ### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen kirjaantuminen onnistui
+ - Jokainen paikannus onnistui
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
