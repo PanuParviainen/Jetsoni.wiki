@@ -20,7 +20,7 @@ Tavoitteena saada aikaseksi nopeakirjautuminen
 ### Linkit
 
   * Vaatimus: [REQIDXXX]() Asiakkaan kirjautuminen palveluun saa kestää normaalisti korkeintaan (4) sekuntia, sekä uloskirjautuminen   
-  * Käyttötapaus: ![](https://www.lucidchart.com/publicSegments/view/22c158f8-944b-43cd-a68b-a598f83ff9dc/image.png
+  * Käyttötapaus: ![](https://www.lucidchart.com/publicSegments/view/22c158f8-944b-43cd-a68b-a598f83ff9dc/image.png)
 
 
 ### Alkutilanne (Pre-state): 
