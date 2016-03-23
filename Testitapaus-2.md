@@ -10,7 +10,7 @@
 
 ### Testin kuvaus:
 
-Videopuhelun yhdistäminen tulee kestää alle 60 sekunttia, muuten yhteys epäonnistuu ja yhdistämistä on yritettävä uudestaan.
+Videopuhelun yhdistäminen tulee kestää alle 60 sekuntia, muuten yhteys epäonnistuu ja yhdistämistä on yritettävä uudestaan.
 
 
 ### Testin tavoitteena:
