@@ -235,6 +235,7 @@ Viimeiset testaukset valmiita aikana 4.4.2016
   * Loppukäyttäjä kirjataan (aikakatkaisu) ulos vain jos ohjelmaa ei käytetä 2 tuntiin.
   * Ylläpidolla on mahdollisuus kirjata loppukäyttäjä ulos vikatilanteissa. 
   * Loppukäyttäjä voi ottaa yhteyttä sovelluksella tukeen.
+  * Uloskirjautuessa ilmoitus onnistuneesta uloskirjautumisesta
 
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
