@@ -202,31 +202,40 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Asiakaalla/käyttäjällä on näkyvissä videopuhelun aikana tulisi näkyä seuraavat painikkeet:
 puhelun sulkeminen, herkun antaminen(lisävaruste), veden lisäys sekä ääniyhteys. Mobiililaitteen välityksellä.
 * Tervehdysviesti on pääkäyttäjän muokattavissa
+* Ulkopuolinen ei saa/pysty ottamaan videopuhelulla yhteyttä toisen asiakkaan OBU:n.
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Uuden tervehdysviestin generointi saa kestää < 5 s
 * Painikkeet tulee olla selkeät, mutta ne eivät saa peittää videopuhelun kuvaa
 
+
 ### Ominaisuuteen liittyvät rajaukset
 
 * Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Kamera ei voi kääntyä
 
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* Tarvits
 
 
 ### Aikataulu/Roadmap
 
-Viimeiset testaukset valmiita aikana xx.xx.xxxx
+Viimeiset testaukset valmiita aikana 4.4.2016
 
-### Ominaisuus 2
+### Ominaisuus 2 Kirjautuminen ja uloskirjautuminen
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
+  * Sovellus ei saa kirjata loppukäyttäjää ulos kesken käytön. Loppukäyttäjä päättää itse milloin kirjaudutaan ulos.
+  * Loppukäyttäjä kirjataan (aikakatkaisu) ulos vain jos ohjelmaa ei käytetä 2 tuntiin.
+  * Ylläpidolla on mahdollisuus kirjata loppukäyttäjä ulos vikatilanteissa. 
+  * Loppukäyttäjä voi ottaa yhteyttä sovelluksella tukeen.
+
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
