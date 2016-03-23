@@ -22,7 +22,9 @@ Testin tavoitteena on testata videopuhelun yhteyden muodostamista erilaisissa ve
 
   **Vaatimusmäärittely:** https://github.com/PanuParviainen/Jetsoni/wiki/Vaatimusm%C3%A4%C3%A4rittely 
 
+
   **Käyttötapaus:** Seuraavan linkin takaa (käyttötapaus 2): https://github.com/PanuParviainen/Jetsoni/wiki/kayttotapaus 
+
 
   **Ominaisuus:** **SPECSIT**
 
@@ -46,6 +48,7 @@ Toistetaan seuraavat testiaskeleet palvelun seuraavilla kuormitusasteilla 30%,40
 ### Huomioon otetaan testin aikana:
 
  ***Huomioitavaa:*** Kirjautumisen aikana näytössä kiertävä kuvake
+
  ***Huomioitavaa:*** Kuva ilmestyy välittömästi kun yhteys luotu
 
 ### Testaamisen lopputilanne:
