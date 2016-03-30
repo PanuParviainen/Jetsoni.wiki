@@ -11,8 +11,8 @@ Lemmikin omistaja haluaa ottaa yhteyden esimerkiksi kotiin omalle lemmikki apina
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-![]()
-![]()
+![](https://www.lucidchart.com/publicSegments/view/69680563-92c4-4de1-85a3-7dfe5260bf79/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/69680563-92c4-4de1-85a3-7dfe5260bf79/image.jpeg)
 ![](https://www.lucidchart.com/publicSegments/view/69680563-92c4-4de1-85a3-7dfe5260bf79/image.jpeg)
