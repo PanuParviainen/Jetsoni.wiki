@@ -19,7 +19,8 @@ Julkinen
 
 ### Oikeudet
 
-Jetsoni
+Jetsoni /
+
 Narsuman
 
 
