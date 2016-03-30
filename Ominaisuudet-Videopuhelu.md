@@ -20,13 +20,13 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
 
-### Käyttöliittymänäkymä/mock
+### Käyttöliittymänäkymä / Mock
+
 
 [Selainversio](https://raw.githubusercontent.com/PanuParviainen/Jetsoni/master/Oma%20PetCapsule%20k%C3%A4ytt%C3%A4j%C3%A4.JPG)
+
+
 [Mobiiliversio]
 (https://raw.githubusercontent.com/PanuParviainen/Jetsoni/master/PetCapsule4.PNG)
 
