@@ -1,4 +1,5 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus [](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20mainos.JPG?raw=true)
+![](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20mainos.JPG?raw=true)
 
 * Ominaisuuden vastuuhenkilö: Panu Parviainen
 * Status (Ehdotus/Suunnitelma)
