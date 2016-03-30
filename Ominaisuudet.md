@@ -13,4 +13,6 @@ Lemmikin omistaja haluaa ottaa yhteyden esimerkiksi kotiin omalle lemmikki apina
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-![](https://www.lucidchart.com/publicSegments/view/a08ac484-4512-4364-a1f7-ce7cfffcb008/image.png)
+![]()
+![]()
+![](https://www.lucidchart.com/publicSegments/view/69680563-92c4-4de1-85a3-7dfe5260bf79/image.jpeg)
