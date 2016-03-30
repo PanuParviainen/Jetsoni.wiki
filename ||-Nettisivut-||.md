@@ -7,12 +7,12 @@
 
 | Nettisivu | Sisään kirjautuneena | Vierailija | Mobiili |
 |:-----:|:-----:|:-----:|:-----:|
-| Etusivu | - | - |
-| Oma PetCapsule | - | - |
-| Kauppa | - | - |
-| Tuki | - | - |
-| Sisään kirjautuminen | - | [](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true)|
-| Rekisteröityminen | - | - |
+| Etusivu | - | - | - |
+| Oma PetCapsule | - | - | - |
+| Kauppa | - | - | - |
+| Tuki | - | - | - |
+| Sisään kirjautuminen | - | - | - |
+| Rekisteröityminen | - | - | - |
 
 [](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true)
 ![](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true)
