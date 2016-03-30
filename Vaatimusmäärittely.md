@@ -196,9 +196,17 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
+[Käyttöliittymän / Mockin esittely kokonaisuudessaan](https://github.com/PanuParviainen/Jetsoni/wiki/%7C%7C-Nettisivut-%7C%7C)
 
-[Käyttöliittymän / Mockin esittely](https://github.com/PanuParviainen/Jetsoni/wiki/%7C%7C-Nettisivut-%7C%7C)
-
+| Nettisivu | Sisään kirjautuneena | Vierailija |
+|:-----:|:-----:|:-----:|
+| Etusivu | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Etusivu%20-%20Kirjauduttu.PNG?raw=true) / [Mobiili](https://github.com/PanuParviainen/Jetsoni/blob/master/PetCapsule3.PNG?raw=true) | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Etusivu%20-%20Kirjauduttu.PNG?raw=true) / [Mobiili](https://github.com/PanuParviainen/Jetsoni/blob/master/PetCapsule1.PNG?raw=true) |
+| Oma PetCapsule | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Oma%20PetCapsule%20k%C3%A4ytt%C3%A4j%C3%A4.JPG?raw=true) / [Mobiili](https://github.com/PanuParviainen/Jetsoni/blob/master/PetCapsule4.PNG?raw=true) | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Oma%20PetCapsule%20vieras.JPG?raw=true) |
+| Kauppa | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Kauppa%20k%C3%A4ytt%C3%A4j%C3%A4.JPG?raw=true) | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Kauppa%20vieras.JPG?raw=true) |
+| Tuki | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Tuki%20k%C3%A4ytt%C3%A4j%C3%A4.JPG?raw=true) / [Mobiili](https://github.com/PanuParviainen/Jetsoni/blob/master/PetCapsule6.PNG?raw=true) | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Tuki%20vieras.JPG?raw=true) |
+| Sisään kirjautuminen | X | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true) / [Mobiili](https://github.com/PanuParviainen/Jetsoni/blob/master/PetCapsule2.PNG?raw=true) |
+| Rekisteröityminen | X | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true) |
+| Asetukset | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Asetukset%20k%C3%A4ytt%C3%A4j%C3%A4.JPG?raw=true) / [Mobiili](https://github.com/PanuParviainen/Jetsoni/blob/master/PetCapsule5.PNG?raw=true) | X |
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
