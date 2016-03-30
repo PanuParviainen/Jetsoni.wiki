@@ -205,20 +205,13 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 
-
 ![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
 
 ### Käyttötapaus 1
 
-![](https://www.lucidchart.com/publicSegments/view/a792fd23-e3c7-4ae2-8221-e639f1c6859c/image.jpeg)
-
 ### Käyttötapaus 2
 
-![](https://www.lucidchart.com/publicSegments/view/4ce24091-0d2c-4fd4-a6fe-21e80148d996/image.jpeg)
-
 ### Käyttötapaus 3
-
-![](https://www.lucidchart.com/publicSegments/view/69680563-92c4-4de1-85a3-7dfe5260bf79/image.jpeg)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
