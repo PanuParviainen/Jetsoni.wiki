@@ -153,11 +153,11 @@ Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
-***TÄHÄN BLUEPRINT***
+**TÄHÄN BLUEPRINT**
 
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
-***TÄHÄN BLUEPRINT***
+**TÄHÄN BLUEPRINT**
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
@@ -172,18 +172,27 @@ Oleellisimpana ominaisuutena pidämme videopuhelua sekä OBU:n toimista. Näin o
 
 
 
-### Käyttötapaukset (Use Cases)
+## Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-![](https://www.lucidchart.com/publicSegments/view/a08ac484-4512-4364-a1f7-ce7cfffcb008/image.png)
-* [Use Case 1](link to use case)
+### Käyttötapaus 1
+
+![](https://www.lucidchart.com/publicSegments/view/a792fd23-e3c7-4ae2-8221-e639f1c6859c/image.jpeg)
+
+### Käyttötapaus 2
+
+![](https://www.lucidchart.com/publicSegments/view/4ce24091-0d2c-4fd4-a6fe-21e80148d996/image.jpeg)
+
+### Käyttötapaus 3
+
+![](https://www.lucidchart.com/publicSegments/view/69680563-92c4-4de1-85a3-7dfe5260bf79/image.jpeg)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että Aatu Apina on puhelun aikana näkyvillä ainakin hetken Tästä tiedän, että Aatu voi hyvin _
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* Käyttäjänä haluan, että Aatu Apina on puhelun aikana näkyvillä ainakin hetken Tästä tiedän, että Aatu voi hyvin _
+* Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
 #3
 
 ### Käyttöliittymänäkymä/mock
