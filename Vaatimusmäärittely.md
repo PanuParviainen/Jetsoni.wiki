@@ -199,6 +199,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 *** TÄHÄN KÄYTTÖLIITTYMÄN LINKKI ***
 
 
+![Hei](https://github.com/PanuParviainen/Jetsoni/wiki/%7C%7C-Nettisivut-%7C%7C)
+
+
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Asiakaalla/käyttäjällä on näkyvissä videopuhelun aikana tulisi näkyä seuraavat painikkeet:
