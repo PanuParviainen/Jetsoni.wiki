@@ -1,12 +1,14 @@
 ### Testitapaus 3 - Jakorasia  : TCID1234 PetCapsule
 [Jakorasia - Tuotteen esittely](https://onedrive.live.com/view.aspx?resid=34830D50F0F1DAF3!5244&ithint=file%2cpptx&app=PowerPoint&authkey=!AEsXYYnt28zwy34)
 
+  * Testitapauksen luoja: Panu Parviainen
   * Testitapauksen suunnittelija: NarsuMan
   * Testitapauksen hyväksyjä: Tarhytti
   * Luontipvm : 26.06.2015
 
 ### Päivityshistoria
 
+* versio 2.0 - 30.3.2016 - Panu Parviainen - testitapaus luotu
 * versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
 * versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
 * versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
