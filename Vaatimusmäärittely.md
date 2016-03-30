@@ -135,18 +135,20 @@ Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
 Palvelun ylläpito ja asiakkaan sitouttaminen. Asiakas tulee käyttämään tuotetta jatkuvasti, eikä kertaluontoisesti. 
 
-### Asiakaspolku käytöönotto [Matias Moilanen ja Mauri] näkökulmasta
+### Asiakaspolku | Tuotteen käytöönotto Matias Moilanen ja Mauri "Sad Frog" L****n näkökulmasta |
 
 
-* Tässä asiakaspolku vaiheessa käytämme Matias Moilasen asiakaspersoonaa esimerkkinä tuotteen onnistuneena käyttöönottona.
-* Sekä valitsimme mahdollisen epäonnistuneen tilanteen asiakaspersoona Maurin avulla.
+* Tässä asiakaspolku vaiheessa käytämme [Matias Moilanen](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Matias-Moilanen) asiakaspersoonaa esimerkkinä tuotteen onnistuneena käyttöönottona.
+
+
+* Sekä valitsimme mahdollisen epäonnistuneen tilanteen asiakaspersoona [Mauri "Sad Frog" L****n](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Mauri%20%22Sad%20Frog%22%20L****n) avulla.
 
 ![](https://www.lucidchart.com/publicSegments/view/e34246d7-1ee2-41b0-8917-5eac4ea838f6/image.png)
 
 
-### Asiakaspolku, Videopuhelun soittaminen [Olga Tammmimäen](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Olga%20Tammimaki) näkökulmasta
+### Asiakaspolku | Videopuhelun soittaminen Olga Tammimäen näkökulmasta |
 
-* Tässä asiakaspolussa käytämme [Olga Tammmimäen](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Olga%20Tammimaki) asiakaspersoonaa esimerkkinä videopuhelu - ominaisuuden käyttöönotosta.
+* Tässä asiakaspolussa käytämme [Olga Tammimäen](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Olga%20Tammimaki) asiakaspersoonaa esimerkkinä videopuhelu - ominaisuuden käyttöönotosta.
 
 ![](https://www.lucidchart.com/publicSegments/view/4e4d1ec5-9426-4257-9974-3287ee289b8b/image.jpeg)
 
@@ -245,7 +247,6 @@ Viimeiset testaukset valmiita 30.3.2016
   * Ylläpidolla on mahdollisuus kirjata loppukäyttäjä ulos vikatilanteissa. 
   * Loppukäyttäjä voi ottaa yhteyttä sovelluksella tukeen.
   * Uloskirjautuessa ilmoitus onnistuneesta uloskirjautumisesta
-
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
