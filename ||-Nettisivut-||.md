@@ -8,7 +8,7 @@
 | Nettisivu | Sisään kirjautuneena | Vierailija |
 |:-----:|:-----:|:-----:|
 | Etusivu | - | - |
-| Oma PatCapsule | - | - |
+| Oma PetCapsule | - | - |
 | Kauppa | - | - |
 | Tuki | - | - |
 
