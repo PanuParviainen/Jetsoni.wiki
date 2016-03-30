@@ -1,16 +1,14 @@
 # Dokumentista
 
-Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti.
-Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana.
-Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. 
+Tämä dokumentti on vaatimusmäärittely joka päivittyy jatkuvasti.
+
+Tavoitteena on luoda kokonaisuudeksi dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. 
 
 Ryhmä ei ota mitään vastuuta dokumentin sisällöstä.
 
 Antoisia hetkiä dokumentin parissa!
 
-tv:Jetsoni
-
-
+- Jetsoni
 
 
 ### Materiaalin luokittelu
@@ -19,24 +17,25 @@ Tämä materiaali on tarkoitettu julkiseen käyttöön
 
 ### Oikeudet
 
-Jetsoni
+Dokumentin oikeudet seuraavilla tahoilla:
 
-Narsuman
+- Jetsoni
+- Narsuman
 
 
 
 # Sisältö
 
-Petcapsule tuotteena toimii obu(tietokone) ja mahdolliset lisälaitteet. Tässä dokumentissa käydään läpi tuotteen suunnittelua.
+Tässä vaatimusmäärittelyssä käymme läpi Petcapsule tuotetta sen suunnittelua ja tuotteen toimintaan liittyviä ominaisuuksia. Lisäksi vaatimusmäärittely sisältää erilaisia käyttötapauksia erilaisilta kohdehenkilöiltä ja testitapauksia sekä kuvauksia asiakasprofiileista. 
 
 
 # Johdatus
 
-  * Dokumentin tehtävänä on yksioikoisesti ja selkeästi ilmaisemaan tietoja tuotteen testauksesta ja suunnittelusta ja näiden menetetmistä 
-  * Mihin se liittyy ? 
-Tämä dokumentti on 
-  * Tuote on suunniteltu asteella joten saatavuus on vielä heikko. 
-  * Oleellista lukijalle ?
+Dokumentin tehtävänä on kertoa tietoa selkeästi ja tuotteen testauksesta ja suunnittelusta. Tuotteena toimii PetCapsule - lemmikkilaitos ja siihen liittyvät ominaisuudet (Videopuhelu yms.) 
+Tämä dokumentti on tehty kuvitteellisesta tuotteesta ja se on vielä suunnitteluasteella. Tuotteen saatavuus on tästä syystä vielä heikko.
+
+Dokumentin taustalla on [Ohjelmointisuunittelu - ja testaus]() kurssi. Kurssin tehtävänä on luoda ryhmätyönä vaatimusmäärittely kuvitteellisesta tuotteesta ja sen ominaisuuksista Github - palveluun.
+Kurssi toteutetaan kevään 2016 aikana.
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
