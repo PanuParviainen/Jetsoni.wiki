@@ -143,12 +143,12 @@ Palvelun ylläpito ja asiakkaan sitouttaminen. Asiakas tulee käyttämään tuot
 * Tässä asiakaspolku vaiheessa käytämme Matias Moilasen asiakaspersoonaa esimerkkinä tuotteen onnistuneena käyttöönottona.
 * Sekä valitsimme mahdollisen epäonnistuneen tilanteen asiakaspersoona Maurin avulla.
 
-* ![](https://www.lucidchart.com/publicSegments/view/e34246d7-1ee2-41b0-8917-5eac4ea838f6/image.png)
+![](https://www.lucidchart.com/publicSegments/view/e34246d7-1ee2-41b0-8917-5eac4ea838f6/image.png)
 
 
 ### Asiakaspolku, Videopuhelun soittaminen [Olga Tammimäki] näkökulmasta
 
-* ![](https://www.lucidchart.com/publicSegments/view/4e4d1ec5-9426-4257-9974-3287ee289b8b/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/4e4d1ec5-9426-4257-9974-3287ee289b8b/image.jpeg)
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
