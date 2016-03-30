@@ -167,15 +167,6 @@ Oleellisimpana ominaisuutena pidämme videopuhelua sekä OBU:n toimista. Näin o
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 
-# Ominaisuus 1 Videopuhelu
-
-* Ominaisuuden vastuuhenkilö: Petteri Virtanen
-* Status Hyväksytty
-
-### Kuvaus
-
-Asiakas on ostanut ja käyttöönottanut PetCapsule järjestelmän. Hänellä on lisävarusteena videopuhelu ominaisuus.
-Lemmikin omistaja haluaa ottaa yhteyden esimerkiksi kotiin omalle lemmikki apinalleen ja toivoo samalla, että apina olisi onnellinen myös Asiakkaan poissaollessaan
 
 
 ### Käyttötapaukset (Use Cases)
@@ -238,6 +229,10 @@ puhelun sulkeminen, herkun antaminen(lisävaruste), veden lisäys sekä ääniyh
 ### Aikataulu/Roadmap
 
 Viimeiset testaukset valmiita 30.3.2016
+
+### Ominaisuus 1 Videopuhelu
+
+8Tästä pääset omainaisuuden sivuille]()
 
 ### Ominaisuus 2 Kirjautuminen ja uloskirjautuminen
 
