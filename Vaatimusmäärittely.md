@@ -152,11 +152,11 @@ Palvelun ylläpito ja asiakkaan sitouttaminen. Asiakas tulee käyttämään tuot
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
-* Blue Print-kuva ?
+***Blue Print-kuva***
 
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
-* Blue Print-kuva ?
+***TÄHÄN BLUEPRINT***
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
@@ -196,9 +196,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-*** TÄHÄN KÄYTTÖLIITTYMÄN LINKKI ***
 
-https://github.com/PanuParviainen/Jetsoni/wiki/%7C%7C-Nettisivut-%7C%7C
+[Käyttöliittymän / Mockin esittely](https://github.com/PanuParviainen/Jetsoni/wiki/%7C%7C-Nettisivut-%7C%7C)
+
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
