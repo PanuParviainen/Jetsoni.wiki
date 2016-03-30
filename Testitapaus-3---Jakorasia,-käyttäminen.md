@@ -21,12 +21,12 @@ Kokeessa testaamme Jakorasian ominaisuuksien käyttöä selaimella ja puhelimell
 - Juoman jakaminen
 - Makupalan antaminen
 - Ilmoitukset toiminnasta
-- Ilmoitukset vikatilanteissa
+- Lemmikin saaminen syömään/juomaan
 
 
 ### Testin tavoite
 
-Testin tavoitteena on nähdä, että palvelujen toiminta on luetettavaa ja nopeaa. Vian ilmetessä käyttäjälle pitäisi tulla ilmoitus viasta/ongelmasta, jota käyttäjä ei voi vahingossakaan sivuuttaa.
+Testin tavoitteena on nähdä, että palvelujen toiminta on luetettavaa ja nopeaa. Jokaisesta laitteen toiminnasta pitäisi tulla käyttäjälle ilmoitus. Lemmikki syö/juo.
 
 ### Linkit
 
@@ -34,7 +34,7 @@ Testin tavoitteena on nähdä, että palvelujen toiminta on luetettavaa ja nopea
 
 ### Alkutilanne (Pre-state): 
 
-Tuote on asennettuna ja valmiina käyttöön, jonka jälkeen lemmikki jää yksinään laitteen kanssa kotiin. Ruokaa, makupaloja ja juotavaa on saatavilla.
+Tuote on asennettuna ja valmiina käyttöön, jonka jälkeen lemmikki jää yksinään laitteen kanssa kotiin/huoneeseen. Ruokaa, makupaloja ja juotavaa on saatavilla.
 
 ### Testiaskeleet (Test Steps)
 
