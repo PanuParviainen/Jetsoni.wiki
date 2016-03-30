@@ -57,8 +57,11 @@ Asenna laite:
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 -PASS
+
    *Toiminta oli luotettavaa ja reaaliaikaista suunnitelmien ja tahtojen mukaan. 
    *Lemmikki ei pelännyt laitetta.
+
 -FAIL
+
    *Jokin toiminta jäi tapahtumatta
    *Lemmikki pelkäsi laitetta (Ei uskaltanut syödä tai juoda)
