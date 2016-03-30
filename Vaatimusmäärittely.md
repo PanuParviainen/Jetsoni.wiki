@@ -25,12 +25,12 @@ Narsuman
 
 
 
-## Sisältö
+# Sisältö
 
 Petcapsule tuotteena toimii obu(tietokone) ja mahdolliset lisälaitteet. Tässä dokumentissa käydään läpi tuotteen suunnittelua.
 
 
-## Johdatus
+# Johdatus
 
   * Dokumentin tehtävänä on yksioikoisesti ja selkeästi ilmaisemaan tietoja tuotteen testauksesta ja suunnittelusta ja näiden menetetmistä 
   * Mihin se liittyy ? 
@@ -54,7 +54,7 @@ Tämä dokumentti on
   - Jetsoni
 
 
-### Aikataulu
+# Aikataulu
 
   * Mitä alustavasti tullaan tekemään ja milloin ?
   * Kannattaa viedä osaksi projektisuunnitelmaa ?
@@ -66,7 +66,7 @@ Tämä dokumentti on
 | Esi-katselmointi | 25.2.2017 | 6.4.2016 | 17.4.2016 | P1 |
 | Vaatimusmäärittely luovutetaan |  | 29.4.2016 |  | P1 |
 
-## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
+
 
 
 ### Sidosryhmät (Stakeholders)
@@ -88,7 +88,14 @@ Sidosryhmät (esimerkkejä)
 * Bad Man, kiusantekijä
 * Snake Consulting Oy, kilpailija
 
-Tunnistetut asiakasprofiilit 
+
+* PetCapsule Oy, Palvelun tarjoaja
+* Masa Massikeisari, yrityksen osakas, Sijoitus Oy AB, osakkeen omistaja 70%
+* Aliisa Anonyymi, yrityksen osakas, Norjan kuninkaan entinen vaimo, omistaa 5 %
+* Tuotantotiimi, yrityksen työntekijät, Tomi, Toni, Turo ja Taru
+* SuurAsiakas A, LemmikkiTukku Oy, yritysasiakas
+* SuurAsiakas B, Liisan Lemmikit Oy "Suomen suurin kissala", yritysasiakas
+* Takinkääntäjä Oy, kilpailija
 
 ## Asiakasprofiilit (Customer Profiles)
 
