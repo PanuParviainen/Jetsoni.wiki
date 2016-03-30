@@ -17,9 +17,8 @@ Tämä kyseinen scenaario kuvastaa häkin tuontia kotiin ja sen käyttöönottam
 [Jakorasia](https://onedrive.live.com/redir?resid=34830D50F0F1DAF3!5244&authkey=!AEsXYYnt28zwy34&ithint=file%2cpptx)
 ![](https://onedrive.live.com/redir?resid=34830D50F0F1DAF3!5244&authkey=!AEsXYYnt28zwy34&ithint=file%2cpptx)
 
-[Häkin valvonta]
-(https://www.lucidchart.com/publicSegments/view/ac3c7afd-5e5b-40d5-b545-f642a19183d9/image.png)
-![]
+[Häkin valvonta](https://www.lucidchart.com/publicSegments/view/ac3c7afd-5e5b-40d5-b545-f642a19183d9/image.png)
+![](https://www.lucidchart.com/publicSegments/view/ac3c7afd-5e5b-40d5-b545-f642a19183d9/image.png)
 POHJA:
 * Tarve
 * Markinnointi
