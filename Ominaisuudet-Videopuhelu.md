@@ -28,8 +28,9 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-
-
+[Selainversio](https://raw.githubusercontent.com/PanuParviainen/Jetsoni/master/Oma%20PetCapsule%20k%C3%A4ytt%C3%A4j%C3%A4.JPG)
+[Mobiiliversio]
+()
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
