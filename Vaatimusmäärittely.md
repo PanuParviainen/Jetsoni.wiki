@@ -15,7 +15,7 @@ tv:Jetsoni
 
 ### Materiaalin luokittelu
 
-Julkinen
+Tämä materiaali on tarkoitettu julkiseen käyttöön
 
 ### Oikeudet
 
