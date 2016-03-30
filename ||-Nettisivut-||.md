@@ -17,4 +17,8 @@
 
 [](https://github.com/PanuParviainen/Jetsoni/blob/master/FluidUI%20-%20Nettisivut%20kaikki.JPG?raw=true)
 ![](https://github.com/PanuParviainen/Jetsoni/blob/master/FluidUI%20-%20Nettisivut%20kaikki.JPG?raw=true)
-*** Nettisivujen sivut ja linkitykset kokonaisuudessaan ***
+*** Selaimen sivut ja linkitykset kokonaisuudessaan ***
+
+[](https://github.com/PanuParviainen/Jetsoni/blob/master/PetCapsule.PNG?raw=true)
+![](https://github.com/PanuParviainen/Jetsoni/blob/master/PetCapsule.PNG?raw=true)
+*** Puhelimen sivut ja linkitykset kokonaisuudessaan ***
