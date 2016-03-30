@@ -30,27 +30,21 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 [Selainversio](https://raw.githubusercontent.com/PanuParviainen/Jetsoni/master/Oma%20PetCapsule%20k%C3%A4ytt%C3%A4j%C3%A4.JPG)
 [Mobiiliversio]
-()
+(https://raw.githubusercontent.com/PanuParviainen/Jetsoni/master/PetCapsule4.PNG)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä näkee jatkuvasti ruudulla "Yhteys muodostettu"
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+[Viittaus testitapaukseen]()
 
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
 
 
 ### Status/Aikataulu/Roadmap
