@@ -115,16 +115,15 @@ Ohjelmistosta tulee olemaan yksinkertaisen toimiva.
 
 Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
+  * Työpöytäversio
+  * Mobiiliversio
   * Kenttäversio  
 
-
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+  * Hallintapaneeli 
+  * Tietokanta-palvelut 
+  * Käyttöliittymät 
+  * Autentikointi 
+  * Laskutus 
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
