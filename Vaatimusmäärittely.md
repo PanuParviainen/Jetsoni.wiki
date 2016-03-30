@@ -19,7 +19,7 @@ Tämä materiaali on tarkoitettu julkiseen käyttöön
 
 ### Oikeudet
 
-Jetsoni /
+Jetsoni
 
 Narsuman
 
