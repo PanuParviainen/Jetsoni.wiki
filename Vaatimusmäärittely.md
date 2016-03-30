@@ -232,7 +232,7 @@ Viimeiset testaukset valmiita 30.3.2016
 
 ### Ominaisuus 1 Videopuhelu
 
-8Tästä pääset omainaisuuden sivuille]()
+[Tästä pääset omainaisuuden sivuille](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet)
 
 ### Ominaisuus 2 Kirjautuminen ja uloskirjautuminen
 
