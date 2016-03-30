@@ -123,7 +123,6 @@ Ohjelmistosta tulee olemaan yksinkertaisen toimiva.
   * Työpöytäversio
   * Mobiiliversio
   * Kenttäversio  
-
   * Hallintapaneeli 
   * Tietokanta-palvelut 
   * Käyttöliittymät 
