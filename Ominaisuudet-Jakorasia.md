@@ -11,6 +11,9 @@
 [](https://github.com/PanuParviainen/Jetsoni/blob/master/jakorasia%20tuotteen%20kuva.JPG?raw=true)
 ![](https://github.com/PanuParviainen/Jetsoni/blob/master/jakorasia%20tuotteen%20kuva.JPG?raw=true)
 
+
+
+
 [Käyttöliittymä](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20k%C3%A4ytt%C3%B6liittym%C3%A4.JPG?raw=true)
 
 ![Käyttöliittymä](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20k%C3%A4ytt%C3%B6liittym%C3%A4.JPG?raw=true)
