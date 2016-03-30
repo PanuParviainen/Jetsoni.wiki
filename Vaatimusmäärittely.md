@@ -144,13 +144,15 @@ Palvelun ylläpito ja asiakkaan sitouttaminen. Asiakas tulee käyttämään tuot
 ![](https://www.lucidchart.com/publicSegments/view/e34246d7-1ee2-41b0-8917-5eac4ea838f6/image.png)
 
 
-### Asiakaspolku, Videopuhelun soittaminen [Olga Tammimäki] näkökulmasta
+### Asiakaspolku, Videopuhelun soittaminen [Olga Tammmimäen](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Olga%20Tammimaki) näkökulmasta
+
+* Tässä asiakaspolussa käytämme [Olga Tammmimäen](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Olga%20Tammimaki) asiakaspersoonaa esimerkkinä videopuhelu - ominaisuuden käyttöönotosta.
 
 ![](https://www.lucidchart.com/publicSegments/view/4e4d1ec5-9426-4257-9974-3287ee289b8b/image.jpeg)
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
-***Blue Print-kuva***
+***TÄHÄN BLUEPRINT***
 
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
@@ -232,7 +234,7 @@ Viimeiset testaukset valmiita 30.3.2016
 
 ### Ominaisuus 1 Videopuhelu
 
-[Tästä pääset omainaisuuden sivuille](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet)
+[Tästä pääset ominaisuuden sivuille](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet)
 
 ### Ominaisuus 2 Kirjautuminen ja uloskirjautuminen
 
