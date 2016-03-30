@@ -169,11 +169,44 @@ Tavoite on, että kummunikointi hoituu mahdollisimman saumattomasti. Tavoite on 
 Oleellisimpana ominaisuutena pidämme videopuhelua sekä OBU:n toimista. Näin ollen asiakas tulee käyttämään tuotetta jatkossa ja tämä mahdollisesti tuottaa tuloja jotka ovat tärkeitä toiminnan jatkumisen kannalta
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
+### Ominaisuus 1 Videopuhelu
+
+[Tästä pääset ominaisuuden sivuille](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet-Videopuhelu)
+
+### Ominaisuus 2 Kirjautuminen ja uloskirjautuminen
+
+### Ominaisuus 3
+
+### Ominaisuus 4
 
 
 ## Käyttötapaukset (Use Cases)
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+
+### Tärkeimmät käyttötapaukset kuvana
+
+![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
+
+### Käyttötapaus 1
+
+   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+
+### Käyttötapaus 2
+
+   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+
+### Käyttötapaus 3
+
+   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+
+### Käyttötapaus 4
+
+   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+
+
+
+![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
 
 ### Käyttötapaus 1
 
@@ -209,11 +242,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 | Asetukset | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Asetukset%20k%C3%A4ytt%C3%A4j%C3%A4.JPG?raw=true) / [Mobiili](https://github.com/PanuParviainen/Jetsoni/blob/master/PetCapsule5.PNG?raw=true) | X |
 
 
-
-### Testauksessa huomioitavaa:
-
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-
 ### Testitapaukset:
 
 - || Testitapaus 1 [PetCapsule kirjautuminen](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-1)
@@ -225,68 +253,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 - || Testitapaus 7 [Jakorasia - anturit/tunnistimet](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-7---Jakorasian-anturit-tunnistimet)
 - || [Kaikki testitapaukset](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaukset)
 
-### Aikataulu/Roadmap
-
-Viimeiset testaukset valmiita 30.3.2016
-
-### Ominaisuus 1 Videopuhelu
-
-[Tästä pääset ominaisuuden sivuille](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet)
-
-### Ominaisuus 2 Kirjautuminen ja uloskirjautuminen
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * Sovellus ei saa kirjata loppukäyttäjää ulos kesken käytön. Loppukäyttäjä päättää itse milloin kirjaudutaan ulos.
-  * Loppukäyttäjä kirjataan (aikakatkaisu) ulos vain jos ohjelmaa ei käytetä 2 tuntiin.
-  * Ylläpidolla on mahdollisuus kirjata loppukäyttäjä ulos vikatilanteissa. 
-  * Loppukäyttäjä voi ottaa yhteyttä sovelluksella tukeen.
-  * Uloskirjautuessa ilmoitus onnistuneesta uloskirjautumisesta
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 3
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 4
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
-
-## Käyttötapaukset
-
-### Tärkeimmät käyttötapaukset kuvana
-
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
-
-### Käyttötapaus 1
-
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 2
-
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 3
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 4
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-
-
-
-![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
 
 
   * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
