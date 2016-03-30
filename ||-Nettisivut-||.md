@@ -1,9 +1,6 @@
 # TÄLLÄ SIVULLA ON ESITELTY MOCK
 
-
-
-[Linkki FluidUI-projektiin](https://www.fluidui.com/editor/live/preview/p_CVveefmkTcIthEMUdSsFhCCW1qq9en0D.1458131682259)
-|| [FluidUI-Editori](https://www.fluidui.com/editor/live/preview/p_CVveefmkTcIthEMUdSsFhCCW1qq9en0D.1458730811263)
+Taulukossa on listattu kaikki PetCapsulen sivut, joita käyttäjä näkee ja käyttää PetCapsulen käyttökokemuksen aikana. Alla on myös kokonaiskuvat selaimen ja puhelimen sivuista ja niiden linkityksistä.
 
 | Nettisivu | Sisään kirjautuneena | Vierailija |
 |:-----:|:-----:|:-----:|
