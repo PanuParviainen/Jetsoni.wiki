@@ -40,9 +40,11 @@ Kurssi toteutetaan kevään 2016 aikana.
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
 * Mitä määritetyltä palvelulta odotetaan?:
+
 Odotusarvona on että palvelulla pystytään pitämään yhteyttä lemmikkiinsä, kun asiakas ei ole kotona. Tuotteeseen voidaan lisätä erilaisia ominaisuuksia, jotka parantavat lemmikin ja asiakkaan yhteydenpitoa.
 
 * Asiakastarina (esimerkki):
+
 Arja Asiakas on työssäkäyvä 40 - vuotias uranainen. Naisella on lemmikkikissa "Muru". Nainen on työstä johtuvista syistä paljon ulkomailla ja kissa joutuu olemaan pitkiä aikoja kotona yksin. Naisella on työmatkoillaan useasti ikävä kissaansa ja haluaisi palvelun jolla pystyy pitämään matkoillaan yhteyttä lemmikkiinsä. PetCapsule Oy tarjoaa Arjalle mahdollisuuden nähdä kissaansa myös työmatkoillaan. 
 
 
@@ -242,7 +244,6 @@ puhelun sulkeminen, herkun antaminen(lisävaruste), veden lisäys sekä ääniyh
 - || Testitapaus 5 [GPS-kaulapanta](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-5)
 - || Testitapaus 6 [PetCapsule rekisteröityminen](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-6)
 - || Testitapaus 7 [Jakorasia - anturit/tunnistimet](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-7---Jakorasian-anturit-tunnistimet)
-
 - || [Kaikki testitapaukset](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaukset)
 
 ### Aikataulu/Roadmap
