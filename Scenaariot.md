@@ -19,6 +19,7 @@ Tämä kyseinen scenaario kuvastaa häkin tuontia kotiin ja sen käyttöönottam
 
 [Häkin valvonta]
 (https://www.lucidchart.com/publicSegments/view/ac3c7afd-5e5b-40d5-b545-f642a19183d9/image.png)
+![]
 POHJA:
 * Tarve
 * Markinnointi
