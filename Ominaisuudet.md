@@ -1,3 +1,3 @@
 LINKITÄ OMINAISUUDET TÄHÄN!
 
-[Jakorasia - ominaisuudet]()
+[Jakorasia - ominaisuudet](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet-Jakorasia)
