@@ -35,16 +35,21 @@ Asenna laite:
 1) Laita laitteeseen yksi ruoka-annos.
 2) Laita laitteeseen yksi makupala.
 3) Laita laitteeseen yksi juoma-annos.
-4) Laita ajastukset pitkälle ajalle 2 annokselle. Sinun pitäisi saada nyt varoitus, ettei tavara laitteessa riitä.
+4) Laita ajastukset pitkälle ajalle 2 annokselle. Sinun pitäisi saada nyt varoitus, ettei tavara laitteessa riitä. Tuen pitäisi saada kanssa ilmoitus.
 5) Poista ajastukset
-6) Estä laitteen ruokajakelun luukun aukeaminen. Kokeile sitten antaa lemmikille ruokaa suoraan selaimelta. Sinun pitäisi saada selaimelle ja puhelimeen varoitusviesti, ettei luukku aukea.
+6) Estä laitteen ruokajakelun luukun aukeaminen. Kokeile sitten antaa lemmikille ruokaa suoraan selaimelta. Sinun pitäisi saada selaimelle ja puhelimeen varoitusviesti, ettei luukku aukea. Tuen pitäisi saada kanssa ilmoitus.
 7) Tee sama makupalojen kanssa.
-8) Tuki vedenjakelu tai laita vesi pois päältä. Kokeile sitten antaa lemmikille vettä suoraan selaimelta. Sinun pitäisi saada selaimelle ja puhelimeen varoitusviesti, ettei vesi ole saatavilla.
-9) Ota laitteesta virrat pois päältä. Sinulle pitäisi tulla ilmoitus puhelimeen ja selaimeen heti, ettei laitteeseen saada yhteyttä.
+8) Tuki vedenjakelu tai laita vesi pois päältä. Kokeile sitten antaa lemmikille vettä suoraan selaimelta. Sinun pitäisi saada selaimelle ja puhelimeen varoitusviesti, ettei vesi ole saatavilla. Tuen pitäisi saada kanssa ilmoitus.
+9) Ota laitteesta virrat pois päältä. Sinulle pitäisi tulla ilmoitus puhelimeen ja selaimeen heti, ettei laitteeseen saada yhteyttä. Tuen pitäisi saada kanssa ilmoitus.
 
 ### Huomioitava testin aikana
 Vikailmoitusten tulemiseen ei saisi mennä kauempaa kuin 3 sekuntia jokaisen virheen sattuessa! 
 
 ### Testin lopputilanne (End-State)
+- Laite on tyhjä kaikista ruoka-aineista.
+- Laite on poissa päältä, ja käyttäjä ei mitenkään voi olla epätietoinen tapahtuneesta.
+- Käyttäjällä on ollut helposti mahdollisuuksia ottaa yhteyttä tukeen.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
+- PASS
+- Laite ilmoitti käyttäjälle kaikin keinoin kaikista ongelmatilanteista. Tuki sai asianmukaiset ilmoitukset kanssa.
