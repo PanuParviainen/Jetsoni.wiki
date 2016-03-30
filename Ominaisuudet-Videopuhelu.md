@@ -1,19 +1,23 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus: Videopuhelu
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Joni Ahonen
+* Tila: Hyväksytty
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Asiakas on ostanut ja käyttöönottanut PetCapsule järjestelmän. Hänellä on lisävarusteena videopuhelu ominaisuus.
+Lemmikin omistaja haluaa ottaa yhteyden esimerkiksi lomamatkaltaan tai työmatkaltaan kotiin omalle lemmikkikissalleen. Näin omistaja voi pitää yhteyttä lemmikkiinsä myös kun hän ei ole fyysisesti paikalla.
 
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+
+![](https://www.lucidchart.com/publicSegments/view/a792fd23-e3c7-4ae2-8221-e639f1c6859c/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/4ce24091-0d2c-4fd4-a6fe-21e80148d996/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/69680563-92c4-4de1-85a3-7dfe5260bf79/image.jpeg)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
@@ -24,7 +28,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
