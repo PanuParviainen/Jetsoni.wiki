@@ -1,12 +1,11 @@
 # Ominaisuus XXXXXXX
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Panu Parviainen
+* Status (Ehdotus/Suunnitelma)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+[Jakorasia - Tuotteen esittely](https://onedrive.live.com/view.aspx?resid=34830D50F0F1DAF3!5244&ithint=file%2cpptx&app=PowerPoint&authkey=!AEsXYYnt28zwy34)
 
 ### Käyttötapaukset (Use Cases)
 
