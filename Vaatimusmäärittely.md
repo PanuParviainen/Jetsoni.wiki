@@ -75,8 +75,7 @@ Arja Asiakas on työssäkäyvä 40 - vuotias uranainen. Naisella on lemmikkikiss
 
 * https://en.wikipedia.org/wiki/Stakeholder_analysis
 * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-* Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
-![](https://www.lucidchart.com/publicSegments/view/4e75d475-6827-4181-a8b1-fae38d997ddc/image.jpeg)
+
 
 Sidosryhmät (esimerkkejä)
 
