@@ -1,4 +1,5 @@
 LINKITÄ OMINAISUUDET TÄHÄN!
 
 [Jakorasia - ominaisuudet](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet-Jakorasia)
+
 [Videopuhelu - ominaisuudet](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet-Videopuhelu)
