@@ -7,11 +7,11 @@
 
 | Nettisivu | Sisään kirjautuneena | Vierailija | Mobiili |
 |:-----:|:-----:|:-----:|:-----:|
-| Etusivu | - | [](https://github.com/PanuParviainen/Jetsoni/blob/master/Etusivu%20-%20Kirjauduttu.PNG?raw=true) | - |
+| Etusivu | - | [Linkki](https://github.com/PanuParviainen/Jetsoni/blob/master/Etusivu%20-%20Kirjauduttu.PNG?raw=true) | - |
 | Oma PetCapsule | - | - | - |
 | Kauppa | - | - | - |
 | Tuki | - | - | - |
-| Sisään kirjautuminen | - | [Linkki kuvaan](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true) | - |
+| Sisään kirjautuminen | - | [Linkki](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true) | - |
 | Rekisteröityminen | - | - | - |
 
 [](https://github.com/PanuParviainen/Jetsoni/blob/master/FluidUI%20-%20Nettisivut%20kaikki.JPG?raw=true)
