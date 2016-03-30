@@ -226,10 +226,13 @@ puhelun sulkeminen, herkun antaminen(lisävaruste), veden lisäys sekä ääniyh
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
 * Tarvits
 
+### Testitapaukset:
+
+[]()
 
 ### Aikataulu/Roadmap
 
-Viimeiset testaukset valmiita aikana 4.4.2016
+Viimeiset testaukset valmiita 30.3.2016
 
 ### Ominaisuus 2 Kirjautuminen ja uloskirjautuminen
 
