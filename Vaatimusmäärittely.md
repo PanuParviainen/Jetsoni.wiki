@@ -61,10 +61,10 @@ Arja Asiakas on työssäkäyvä 40 - vuotias uranainen. Naisella on lemmikkikiss
 
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 13.1.2016 | 29.4.2016 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | 6.4.2016 | 17.4.2016 | P1 |
-| Vaatimusmäärittely luovutetaan | 13.1.2016 | 6.4.2016 |  | P1 |
+| Profiiliasiakastapaamiset | 13.1.2016 | 30.3.2016 |  | P3 |
+| Sidosryhmä tapaaminen | 13.2.2017 | | P4 |
+| Esi-katselmointi | 25.2.2017 | 6.4.2016 | P1 |
+| Vaatimusmäärittely luovutetaan | 13.1.2016 | 6.4.2016 | | P1 |
 
 
 
@@ -114,13 +114,11 @@ Sidosryhmät (esimerkkejä)
 ![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
 
-
 ## Palvelun osa-aluejako (Service Domain areas)
 
-PetCapsule ohjelmisto käytetään pääasiallisesti mobiililaitteella mikä mahdollistaa nopean kummunikoinnin omalle lemmikille. Ohjelmisto on suunnitteilla. 
+PetCapsule ohjelmisto käytetään pääasiallisesti mobiililaitteella mikä mahdollistaa nopean kommunikoinnin omalle lemmikille. Ohjelmisto on suunnitteilla. 
 Ohjelmistosta tulee olemaan yksinkertaisen toimiva.
 
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
   * Työpöytäversio
   * Mobiiliversio
