@@ -7,10 +7,12 @@
 ### Kuvaus
 
 [Jakorasia - Tuotteen esittely](https://onedrive.live.com/view.aspx?resid=34830D50F0F1DAF3!5244&ithint=file%2cpptx&app=PowerPoint&authkey=!AEsXYYnt28zwy34)
+
 [](https://github.com/PanuParviainen/Jetsoni/blob/master/jakorasia%20tuotteen%20kuva.JPG?raw=true)
 ![](https://github.com/PanuParviainen/Jetsoni/blob/master/jakorasia%20tuotteen%20kuva.JPG?raw=true)
 
 [Käyttöliittymä](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20k%C3%A4ytt%C3%B6liittym%C3%A4.JPG?raw=true)
+
 ![Käyttöliittymä](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20k%C3%A4ytt%C3%B6liittym%C3%A4.JPG?raw=true)
 
 ### Käyttötapaukset (Use Cases)
