@@ -11,7 +11,8 @@
 | Oma PetCapsule | - | - |
 | Kauppa | - | - |
 | Tuki | - | - |
-| Sisään kirjautuminen | - | - |
+| Sisään kirjautuminen | - | [](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true)
+![](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true) |
 | Rekisteröityminen | - | - |
 
 [](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true)
