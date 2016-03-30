@@ -198,7 +198,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 *** TÄHÄN KÄYTTÖLIITTYMÄN LINKKI ***
 
-![](https://github.com/PanuParviainen/Jetsoni/wiki/%7C%7C-Nettisivut-%7C%7C)
+https://github.com/PanuParviainen/Jetsoni/wiki/%7C%7C-Nettisivut-%7C%7C
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
