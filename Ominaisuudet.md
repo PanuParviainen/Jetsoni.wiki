@@ -1,4 +1,4 @@
-# Ominaisuus 1 Videopuhelu
+# Ominaisuus 1:  Videopuhelu
 
 * Ominaisuuden vastuuhenkilö: Petteri Virtanen
 * Status Hyväksytty
