@@ -171,7 +171,6 @@ Oleellisimpana ominaisuutena pidämme videopuhelua sekä OBU:n toimista. Näin o
 
 
 
-
 ## Käyttötapaukset (Use Cases)
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
@@ -209,25 +208,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 | Rekisteröityminen | X | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true) |
 | Asetukset | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Asetukset%20k%C3%A4ytt%C3%A4j%C3%A4.JPG?raw=true) / [Mobiili](https://github.com/PanuParviainen/Jetsoni/blob/master/PetCapsule5.PNG?raw=true) | X |
 
-
-### Ominaisuuteen liittyvät toiminnalliset vaatimukset
-
-* Asiakaalla/käyttäjällä on näkyvissä videopuhelun aikana tulisi näkyä seuraavat painikkeet:
-puhelun sulkeminen, herkun antaminen(lisävaruste), veden lisäys sekä ääniyhteys. Mobiililaitteen välityksellä.
-* Tervehdysviesti on pääkäyttäjän muokattavissa
-* Ulkopuolinen ei saa/pysty ottamaan videopuhelulla yhteyttä toisen asiakkaan OBU:n.
-
-
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-* Uuden tervehdysviestin generointi saa kestää < 5 s
-* Painikkeet tulee olla selkeät, mutta ne eivät saa peittää videopuhelun kuvaa
-
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-* Kamera ei voi kääntyä
 
 
 ### Testauksessa huomioitavaa:
