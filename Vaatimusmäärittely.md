@@ -148,12 +148,10 @@ Palvelun ylläpito ja asiakkaan sitouttaminen. Asiakas tulee käyttämään tuot
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
-* lorem ipsum
 * Blue Print-kuva ?
 
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
-* lorem ipsum
 * Blue Print-kuva ?
 
 
