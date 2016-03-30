@@ -235,7 +235,6 @@ puhelun sulkeminen, herkun antaminen(lisävaruste), veden lisäys sekä ääniyh
 - || Testitapaus 5 [GPS-kaulapanta](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-5)
 - || Testitapaus 6 [PetCapsule rekisteröityminen](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-6)
 - || Testitapaus 7 [Jakorasia - anturit/tunnistimet](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-7---Jakorasian-anturit-tunnistimet)
-
 - || [Testipaukset](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaukset)
 
 ### Aikataulu/Roadmap
