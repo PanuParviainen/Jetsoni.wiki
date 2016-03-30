@@ -34,23 +34,26 @@ Tässä vaatimusmäärittelyssä käymme läpi Petcapsule tuotetta sen suunnitte
 Dokumentin tehtävänä on kertoa tietoa selkeästi ja tuotteen testauksesta ja suunnittelusta. Tuotteena toimii PetCapsule - lemmikkilaitos ja siihen liittyvät ominaisuudet (Videopuhelu yms.) 
 Tämä dokumentti on tehty kuvitteellisesta tuotteesta ja se on vielä suunnitteluasteella. Tuotteen saatavuus on tästä syystä vielä heikko.
 
-Dokumentin taustalla on [Ohjelmointisuunittelu - ja testaus]() kurssi. Kurssin tehtävänä on luoda ryhmätyönä vaatimusmäärittely kuvitteellisesta tuotteesta ja sen ominaisuuksista Github - palveluun.
+Dokumentin taustalla on [Ohjelmointisuunittelu - ja testaus](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing) kurssi. Kurssin tehtävänä on luoda ryhmätyönä vaatimusmäärittely kuvitteellisesta tuotteesta ja sen ominaisuuksista Github - palveluun.
 Kurssi toteutetaan kevään 2016 aikana.
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
+* Mitä määritetyltä palvelulta odotetaan?:
+Odotusarvona on että palvelulla pystytään pitämään yhteyttä lemmikkiinsä, kun asiakas ei ole kotona. Tuotteeseen voidaan lisätä erilaisia ominaisuuksia, jotka parantavat lemmikin ja asiakkaan yhteydenpitoa.
 
-  * Asiakastarina
+* Asiakastarina (esimerkki):
+Arja Asiakas on työssäkäyvä 40 - vuotias uranainen. Naisella on lemmikkikissa "Muru". Nainen on työstä johtuvista syistä paljon ulkomailla ja kissa joutuu olemaan pitkiä aikoja kotona yksin. Naisella on työmatkoillaan useasti ikävä kissaansa ja haluaisi palvelun jolla pystyy pitämään matkoillaan yhteyttä lemmikkiinsä. PetCapsule Oy tarjoaa Arjalle mahdollisuuden nähdä kissaansa myös työmatkoillaan. 
+
 
 ### Tilaaja
 
-  - Narsuman
+  - Tuotteen tilaajana toimii Narsuman
 
 
 ### Toimittaja
 
-  - Jetsoni
+  - Tuotteen toimittajana toimii Jetsoni
 
 
 # Aikataulu
