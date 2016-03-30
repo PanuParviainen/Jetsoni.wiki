@@ -51,5 +51,9 @@ Asenna laite:
 
 
 ### Testin lopputilanne (End-State)
+-Lemmikki on syönyt ja juonut. Laitteessa edelleen ruoka-aineita. Laite on edelleen käyttövalmiina.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
+-PASS
+-Toiminta oli luotettavaa ja reaaliaikaista suunnitelmien ja tahtojen mukaan. 
+-Lemmikki ei pelännyt laitetta.
