@@ -37,7 +37,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-[Viittaus testitapaukseen]()
+[Viittaus testitapaukseen](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-2)
 
 
 ### Testauksessa huomioitavaa:
