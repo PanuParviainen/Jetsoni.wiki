@@ -1,7 +1,7 @@
 # Ominaisuus 1:  Videopuhelu
 
 * Ominaisuuden vastuuhenkilö: Joni Ahonen
-* Status Hyväksytty
+* Status: Hyväksytty
 
 ### Kuvaus
 
