@@ -130,12 +130,11 @@ Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
   * Autentikointi 
   * Laskutus 
 
-## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
-Palvelun ylläpito ja asiakkaan sitouttaminen. Asiakas tulee käyttämään tuotetta jatkuvasti, eikä kertaluontoisesti. 
+# Tärkeimmät asiakaspolut valittujen asiakasprofiilien näkökulmasta
 
-### Asiakaspolku | Tuotteen käytöönotto Matias Moilanen ja Mauri "Sad Frog" L****n näkökulmasta |
+
+## Asiakaspolku 1 | Tuotteen käytöönotto Matias Moilanen ja Mauri "Sad Frog" L****n näkökulmasta |
 
 
 * Tässä asiakaspolku vaiheessa käytämme [Matias Moilanen](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Matias-Moilanen) asiakaspersoonaa esimerkkinä tuotteen onnistuneena käyttöönottona.
@@ -146,7 +145,7 @@ Palvelun ylläpito ja asiakkaan sitouttaminen. Asiakas tulee käyttämään tuot
 ![](https://www.lucidchart.com/publicSegments/view/e34246d7-1ee2-41b0-8917-5eac4ea838f6/image.png)
 
 
-### Asiakaspolku | Videopuhelun soittaminen Olga Tammimäen näkökulmasta |
+## Asiakaspolku 2 | Videopuhelun soittaminen Olga Tammimäen näkökulmasta |
 
 * Tässä asiakaspolussa käytämme [Olga Tammimäen](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Olga%20Tammimaki) asiakaspersoonaa esimerkkinä videopuhelu - ominaisuuden käyttöönotosta.
 
