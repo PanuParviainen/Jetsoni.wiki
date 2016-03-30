@@ -7,6 +7,9 @@
 
 [Jakorasia - Tuotteen esittely](https://onedrive.live.com/view.aspx?resid=34830D50F0F1DAF3!5244&ithint=file%2cpptx&app=PowerPoint&authkey=!AEsXYYnt28zwy34)
 
+[](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20mainos.JPG?raw=true)
+![](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20mainos.JPG?raw=true)
+
 ### Käyttötapaukset (Use Cases)
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
