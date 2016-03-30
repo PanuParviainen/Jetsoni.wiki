@@ -196,7 +196,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+*** TÄHÄN KÄYTTÖLIITTYMÄN LINKKI ***
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
