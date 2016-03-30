@@ -228,7 +228,7 @@ puhelun sulkeminen, herkun antaminen(lisävaruste), veden lisäys sekä ääniyh
 
 ### Testitapaukset:
 
-[]()
+[Täältä löydät testitapaukset.](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaukset)
 
 ### Aikataulu/Roadmap
 
