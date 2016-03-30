@@ -64,7 +64,7 @@ Arja Asiakas on työssäkäyvä 40 - vuotias uranainen. Naisella on lemmikkikiss
 | Profiiliasiakastapaamiset | 13.1.2016 | 29.4.2016 |  | P3 |
 | Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
 | Esi-katselmointi | 25.2.2017 | 6.4.2016 | 17.4.2016 | P1 |
-| Vaatimusmäärittely luovutetaan |  | 6.4.2016 |  | P1 |
+| Vaatimusmäärittely luovutetaan | 13.1.2016 | 6.4.2016 |  | P1 |
 
 
 
