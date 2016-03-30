@@ -5,8 +5,8 @@
 [Linkki FluidUI-projektiin](https://www.fluidui.com/editor/live/preview/p_CVveefmkTcIthEMUdSsFhCCW1qq9en0D.1458131682259)
 || [FluidUI-Editori](https://www.fluidui.com/editor/live/preview/p_CVveefmkTcIthEMUdSsFhCCW1qq9en0D.1458730811263)
 
-| Nettisivu | Sisään kirjautuneena | Vierailija | Mobiili |
-|:-----:|:-----:|:-----:|:-----:|
+| Nettisivu | Sisään kirjautuneena | Vierailija |
+|:-----:|:-----:|:-----:|
 | Etusivu | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Etusivu%20-%20Kirjauduttu.PNG?raw=true) / [Mobiili]() | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Etusivu%20-%20Kirjauduttu.PNG?raw=true) / [Mobiili](https://github.com/PanuParviainen/Jetsoni/blob/master/PetCapsule1.PNG?raw=true) |
 | Oma PetCapsule | [Linkki](https://github.com/PanuParviainen/Jetsoni/blob/master/Oma%20PetCapsule%20k%C3%A4ytt%C3%A4j%C3%A4.JPG?raw=true) | [Linkki](https://github.com/PanuParviainen/Jetsoni/blob/master/Oma%20PetCapsule%20vieras.JPG?raw=true) |
 | Kauppa | [Linkki](https://github.com/PanuParviainen/Jetsoni/blob/master/Kauppa%20k%C3%A4ytt%C3%A4j%C3%A4.JPG?raw=true) | [Linkki](https://github.com/PanuParviainen/Jetsoni/blob/master/Kauppa%20vieras.JPG?raw=true) |
