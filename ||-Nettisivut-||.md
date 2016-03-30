@@ -14,6 +14,10 @@
 | Sisään kirjautuminen | - | - | - |
 | Rekisteröityminen | - | - | - |
 
+[](https://github.com/PanuParviainen/Jetsoni/blob/master/FluidUI%20-%20Nettisivut%20kaikki.JPG?raw=true)
+![](https://github.com/PanuParviainen/Jetsoni/blob/master/FluidUI%20-%20Nettisivut%20kaikki.JPG?raw=true)
+*** Nettisivujen sivut ja linkitykset kokonaisuudessaan ***
+
 [](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true)
 ![](https://github.com/PanuParviainen/Jetsoni/blob/master/SignUp.PNG?raw=true)
 ***Sisäänkirjautumissivu || Luo uusi käyttäjä***
