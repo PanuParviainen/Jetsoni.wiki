@@ -47,6 +47,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Status/Aikataulu/Roadmap
 
-| Status | |
+| Status | Tila |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Hyväksytty/ Hylätty | Hyväksytty |
