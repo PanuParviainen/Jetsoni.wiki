@@ -6,8 +6,7 @@
 ### Kuvaus
 
 Asiakas on ostanut ja käyttöönottanut PetCapsule järjestelmän. Hänellä on lisävarusteena videopuhelu ominaisuus.
-Lemmikin omistaja haluaa ottaa yhteyden esimerkiksi kotiin omalle lemmikki apinalleen ja toivoo samalla, että apina olisi onnellinen myös Asiakkaan poissaollessaan
-
+Lemmikin omistaja haluaa ottaa yhteyden esimerkiksi lomamatkaltaan tai työmatkaltaan kotiin omalle lemmikkikissalleen. Näin omistaja voi pitää yhteyttä lemmikkiinsä myös kun hän ei ole fyysisesti paikalla.
 
 ### Käyttötapaukset (Use Cases)
 
