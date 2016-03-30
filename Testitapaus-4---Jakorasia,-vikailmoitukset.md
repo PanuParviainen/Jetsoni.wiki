@@ -54,4 +54,6 @@ Vikailmoitusten tulemiseen ei saisi mennä kauempaa kuin 3 sekuntia jokaisen vir
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 - PASS
-- Laite ilmoitti käyttäjälle kaikin keinoin kaikista ongelmatilanteista. Tuki sai asianmukaiset ilmoitukset kanssa.
+   * Jos käyttäjä ja tuki on saanut kaikki ilmoitukset 5sec sisään ongelmatilanteen ilmetessä.
+- FAIL
+   * Jos käyttäjä tai tuki ei saa kaikkia ilmoituksia 5sec sisään ongelmatilanteen ilmetessä.
