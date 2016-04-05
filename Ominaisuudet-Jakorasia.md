@@ -27,31 +27,32 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 #3
 
 ### Käyttöliittymänäkymä/mock
+Käyttöliittymäehdotus(Selain)
+![]()
 
-[Käyttöliittymä(ehdotus)](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20k%C3%A4ytt%C3%B6liittym%C3%A4.JPG?raw=true)
-
+Käyttöliittymäehdotus(Mobiili)
 ![Käyttöliittymä](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20k%C3%A4ytt%C3%B6liittym%C3%A4.JPG?raw=true)
 
-### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+### Ominaisuuteen liittyvät vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Laitteen asentaminen on käyttäjälle helppoa tehdä itse tai tuen avulla.
+* Laitteen pitää saada verkkovirtaa ja vesipiste (Autom. tai mekaaninen).
+* Käyttäjän on helppo itse lisätä/poistaa ruoka-aineta laitteesta.
+* Laitteeseen saadaan aina yhteys haluttaessa/tarvittaessa. (Selain & Mobiili)
+      - VAATIMUKSENA INTERNET_YHTEYDET!
+* Laitteen käyttö pitää olla helppoa, luotettavaa ja yksinkertaista käyttäjälle.
+* Laitteen toiminta on hiljaista ja rauhallista, jotta lemmikki ei pelkää.
+* Vikatilanteita ei voi sattua ilman, että siihen pystytään heti reagoimaan asianmukaisella tavalla.
 
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Lemmikki ei saa olla tarpeeksi iso/vahva laitteen kaatamiseen/rikkomiseen, esimerkiksi karhu.
 
+### Testaus:
 
-### Testauksessa huomioitavaa:
-
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
-
+- || Testitapaus 3 [Jakorasian käyttäminen](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-3---Jakorasia,-k%C3%A4ytt%C3%A4minen)
+- || Testitapaus 4 [Jakorasian vikailmoitukset](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-4---Jakorasia,-vikailmoitukset)
 
 ### Status/Aikataulu/Roadmap
 
