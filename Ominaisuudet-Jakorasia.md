@@ -23,9 +23,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* _Olen töissä ja minulle tuli yhtäkkiä sellainen tunne, että rakkaallani on nälkä. Haluisin kovasti antaa hänelle makupalan, mutta en voi poistua johtavana kirurgina kesken leikkauksen...
+* _Meen jätkien kanssa viikoks Balille ja en kyllä haulais et mun koira olis exän ruokinnan varassa koko viikon...
+* _Soitin videopuhelun kultamussukalleni ja näin kuinka hänen vesikuppinsä oli tyhjä. Olisipa jokin tapa vain painaa puhelimesta nappia ja apina saisi vettä...
 
 ### Käyttöliittymänäkymä/mock
 Käyttöliittymäehdotus(Selain)
