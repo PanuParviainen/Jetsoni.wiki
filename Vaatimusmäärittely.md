@@ -109,11 +109,9 @@ Ohjelmistosta tulee olemaan yksinkertaisen toimiva.
   * Käyttöliittymät 
   * Autentikointi 
 
-Ohjelmisto on suunnitteilla.
+## Tärkeimmät asiakaspolut valittujen asiakasprofiilien näkökulmasta
 
-# Tärkeimmät asiakaspolut valittujen asiakasprofiilien näkökulmasta
-
-## Asiakaspolku 1 | Tuotteen käytöönotto Matias Moilanen ja Mauri "Sad Frog" L****n näkökulmasta |
+Asiakaspolku 1 | Tuotteen käytöönotto Matias Moilanen ja Mauri "Sad Frog" L****n näkökulmasta |
 
 * Tässä asiakaspolku vaiheessa käytämme [Matias Moilanen](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Matias-Moilanen) asiakaspersoonaa esimerkkinä tuotteen onnistuneena käyttöönottona.
 
