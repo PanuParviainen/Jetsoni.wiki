@@ -33,6 +33,8 @@ Käyttöliittymäehdotus(Selain)
 Käyttöliittymäehdotus(Mobiili)
 ![Käyttöliittymä](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20k%C3%A4ytt%C3%B6liittym%C3%A4.JPG?raw=true)
 
+[[File:https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20k%C3%A4ytt%C3%B6liittym%C3%A4.JPG?raw=true|thumb|alt=A large clock tower and other buildings line a great river.|This text is displayed.|upright=0.35|right]]
+
 ### Ominaisuuteen liittyvät vaatimukset
 
 * Laitteen asentaminen on käyttäjälle helppoa tehdä itse tai tuen avulla.
