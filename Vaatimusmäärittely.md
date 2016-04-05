@@ -138,7 +138,7 @@ Oleellisimpana ominaisuutena pidämme videopuhelua sekä OBU:n toimista. Näin o
 ### Ominaisuus 4 [Laitteen käyttöönotto/kirjautuminen](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuus4---Laitteen-k%C3%A4ytt%C3%B6%C3%B6notto-kirjautuminen)
 
 
-### Käyttöliittymänäkymä/mock
+##Käyttöliittymänäkymä/mock
 
 [Käyttöliittymän / Mockin esittely kokonaisuudessaan](https://github.com/PanuParviainen/Jetsoni/wiki/%7C%7C-Nettisivut-%7C%7C)
 
@@ -153,7 +153,7 @@ Oleellisimpana ominaisuutena pidämme videopuhelua sekä OBU:n toimista. Näin o
 | Asetukset | [Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Asetukset%20k%C3%A4ytt%C3%A4j%C3%A4.JPG?raw=true) / [Mobiili](https://github.com/PanuParviainen/Jetsoni/blob/master/PetCapsule5.PNG?raw=true) | X |
 
 
-### Testitapaukset:
+## Testitapaukset:
 
 - || Testitapaus 1 [PetCapsule kirjautuminen](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-1)
 - || Testitapaus 2 [Videopuhelu](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-2)
@@ -163,7 +163,3 @@ Oleellisimpana ominaisuutena pidämme videopuhelua sekä OBU:n toimista. Näin o
 - || Testitapaus 6 [PetCapsule rekisteröityminen](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-6)
 - || Testitapaus 7 [Jakorasia - anturit/tunnistimet](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-7---Jakorasian-anturit-tunnistimet)
 - || [Kaikki testitapaukset](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaukset)
-
-
-
-  * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
