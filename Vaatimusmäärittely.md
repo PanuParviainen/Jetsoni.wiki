@@ -111,20 +111,10 @@ Ohjelmistosta tulee olemaan yksinkertaisen toimiva.
 
 ## Tärkeimmät asiakaspolut valittujen asiakasprofiilien näkökulmasta
 
-Asiakaspolku 1 | Tuotteen käytöönotto Matias Moilanen ja Mauri "Sad Frog" L****n näkökulmasta |
-
-* Tässä asiakaspolku vaiheessa käytämme [Matias Moilanen](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Matias-Moilanen) asiakaspersoonaa esimerkkinä tuotteen onnistuneena käyttöönottona.
-
-* Sekä valitsimme mahdollisen epäonnistuneen tilanteen asiakaspersoona [Mauri "Sad Frog" L****n](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Mauri%20%22Sad%20Frog%22%20L****n) avulla.
-
-![](https://www.lucidchart.com/publicSegments/view/e34246d7-1ee2-41b0-8917-5eac4ea838f6/image.png)
+[Asiakaspolku1 - Matias Moilanen ja Mauri "Sad Frog" L****](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakaspolku1---Matias-Moilanen-ja-Mauri-%22Sad-Frog%22-L****)
 
 
-## Asiakaspolku 2 | Videopuhelun soittaminen Olga Tammimäen näkökulmasta |
 
-* Tässä asiakaspolussa käytämme [Olga Tammimäen](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Olga%20Tammimaki) asiakaspersoonaa esimerkkinä videopuhelu - ominaisuuden käyttöönotosta.
-
-![](https://www.lucidchart.com/publicSegments/view/4e4d1ec5-9426-4257-9974-3287ee289b8b/image.jpeg)
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
