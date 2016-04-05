@@ -123,13 +123,6 @@ Ohjelmistosta tulee olemaan yksinkertaisen toimiva.
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-  * Kirjataan tärkeimmät ominaisuudet
-PetCapsulen tärkeimpinä ominaisuuksina on asiakkaan vaivaton kommunikointi omalle rakkaalle lemmikille etänä videopuhelun avulla. Videopuhelun kautta asiakas näkee miten lemmikillä menee ja asiakas voi täten seurata lemmikkinsä tekemisiä ja palkita niitä mahdollisilla herkuilla.
-Tavoite on, että kummunikointi hoituu mahdollisimman saumattomasti. Tavoite on myös täyttää lemmikin tarpeet kun lemmikin omistaja ei ole paikalla.
-  * Mitä ovat oleelliset ominaiduudet ?
-Oleellisimpana ominaisuutena pidämme videopuhelua sekä OBU:n toimista. Näin ollen asiakas tulee käyttämään tuotetta jatkossa ja tämä mahdollisesti tuottaa tuloja jotka ovat tärkeitä toiminnan jatkumisen kannalta
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
-
 ### Ominaisuus 1 [Videopuhelu](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet-Videopuhelu)
 
 ### Ominaisuus 2 [Jakorasia]()
