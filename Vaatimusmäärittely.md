@@ -135,7 +135,7 @@ Oleellisimpana ominaisuutena pidämme videopuhelua sekä OBU:n toimista. Näin o
 
 ### Ominaisuus 3 [GPS-kaulapanta]()
 
-### Ominaisuus 4 [Laitteen käyttöönotto/kirjautuminen]()
+### Ominaisuus 4 [Laitteen käyttöönotto/kirjautuminen](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuus4---Laitteen-k%C3%A4ytt%C3%B6%C3%B6notto-kirjautuminen)
 
 
 ### Käyttöliittymänäkymä/mock
