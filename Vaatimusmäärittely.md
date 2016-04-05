@@ -123,13 +123,13 @@ Ohjelmistosta tulee olemaan yksinkertaisen toimiva.
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-### Ominaisuus 1 [Videopuhelu](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet-Videopuhelu)
+Ominaisuus 1 [Videopuhelu](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet-Videopuhelu)
 
-### Ominaisuus 2 [Jakorasia]()
+Ominaisuus 2 [Jakorasia]()
 
-### Ominaisuus 3 [GPS-kaulapanta]()
+Ominaisuus 3 [GPS-kaulapanta]()
 
-### Ominaisuus 4 [Laitteen käyttöönotto/kirjautuminen](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuus4---Laitteen-k%C3%A4ytt%C3%B6%C3%B6notto-kirjautuminen)
+Ominaisuus 4 [Laitteen käyttöönotto/kirjautuminen](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuus4---Laitteen-k%C3%A4ytt%C3%B6%C3%B6notto-kirjautuminen)
 
 
 ##Käyttöliittymänäkymä/mock
