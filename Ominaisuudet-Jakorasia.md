@@ -28,14 +28,16 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * _Soitin videopuhelun kultamussukalleni ja näin kuinka hänen vesikuppinsä oli tyhjä. Olisipa jokin tapa vain painaa puhelimesta nappia ja apina saisi vettä...
 
 ### Käyttöliittymänäkymä/mock
+
+
 Käyttöliittymäehdotus(Selain)
 
-![]()
+![Käyttöliitymä-Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia-K%C3%A4ytt%C3%B6liittym%C3%A4-Selain.JPG?raw=true)
 
 
 Käyttöliittymäehdotus(Mobiili)
 
-![Käyttöliittymä](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20k%C3%A4ytt%C3%B6liittym%C3%A4.JPG?raw=true)
+![Käyttöliittymä-Mobiili](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20k%C3%A4ytt%C3%B6liittym%C3%A4.JPG?raw=true)
 
 
 ### Ominaisuuteen liittyvät vaatimukset
