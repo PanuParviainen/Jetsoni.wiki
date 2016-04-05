@@ -138,21 +138,6 @@ Oleellisimpana ominaisuutena pidämme videopuhelua sekä OBU:n toimista. Näin o
 ### Ominaisuus 4 [Laitteen käyttöönotto/kirjautuminen]()
 
 
-## Käyttötapaukset (Use Cases)
-
-Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-### Tärkeimmät käyttötapaukset kuvana
-
-### Käyttötapaus 1
-
-### Käyttötapaus 2
-
-### Käyttötapaus 3
-
-### Käyttötapaus 4
-
-
 ### Alustavat käyttäjätarinat (User Storys)
 
 * Käyttäjänä haluan, että Aatu Apina on puhelun aikana näkyvillä ainakin hetken Tästä tiedän, että Aatu voi hyvin _
