@@ -112,7 +112,7 @@ Ohjelmistosta tulee olemaan yksinkertaisen toimiva.
 ## Tärkeimmät asiakaspolut valittujen asiakasprofiilien näkökulmasta
 
 [Asiakaspolku1 - Matias Moilanen ja Mauri "Sad Frog" L****](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakaspolku1---Matias-Moilanen-ja-Mauri-%22Sad-Frog%22-L****)
-
+[Asiakaspolku2 - Videopuhelun soittaminen (Olga Tammimäki)](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakaspolku---Videopuhelun-soittaminen-(Olga-Tammim%C3%A4ki))
 
 
 
