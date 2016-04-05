@@ -86,7 +86,7 @@ Esimerkkejä PetCapsule Oy sidosryhmän jäsenistä.
 
 ## Sidosryhmäkartta (Stakeholder map)
 
-TÄHÄN OMA!
+![](https://www.lucidchart.com/publicSegments/view/fe4bacce-127f-4636-8711-554220e30e33/image.jpeg)
 
 ## Asiakasprofiilit (Customer Profiles)
 
