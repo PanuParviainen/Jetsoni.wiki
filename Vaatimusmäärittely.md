@@ -82,6 +82,7 @@ Esimerkkejä PetCapsule Oy sidosryhmän jäsenistä.
 * SuurAsiakas A, LemmikkiTukku Oy, yritysasiakas
 * SuurAsiakas B, Liisan Lemmikit Oy "Suomen suurin kissala", yritysasiakas
 * Takinkääntäjä Oy, kilpailija
+* Tommi Tolvana, asiakas
 
 ## Sidosryhmäkartta (Stakeholder map)
 
