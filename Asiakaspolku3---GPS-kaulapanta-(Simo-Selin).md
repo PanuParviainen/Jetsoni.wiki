@@ -1,4 +1,4 @@
-## Asiakaspolku 2 | Videopuhelun soittaminen Olga Tammimäen näkökulmasta |
+## Asiakaspolku 3 | Videopuhelun soittaminen Olga Tammimäen näkökulmasta |
 
 * Tässä asiakaspolussa käytämme [Simo Selin](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Simo%20Selin) asiakaspersoonaa esimerkkinä GPS-kaulapanta - ominaisuuden käyttöönotosta.
 
