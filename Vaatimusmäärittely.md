@@ -83,6 +83,10 @@ Esimerkkejä PetCapsule Oy sidosryhmän jäsenistä.
 * SuurAsiakas B, Liisan Lemmikit Oy "Suomen suurin kissala", yritysasiakas
 * Takinkääntäjä Oy, kilpailija
 
+## Sidosryhmäkartta (Stakeholder map)
+
+TÄHÄN OMA!
+
 ## Asiakasprofiilit (Customer Profiles)
 
   * [Jarno Purnu](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Jarno-Purnu)
@@ -94,10 +98,6 @@ Esimerkkejä PetCapsule Oy sidosryhmän jäsenistä.
   * [Mauri "Sad Frog" L****n](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Mauri%20%22Sad%20Frog%22%20L****n)
   * [Jamppa K. Ukka](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Jamppa%20K.Ukka)
   * [Eliisa Avanto](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Eliisa%20Avanto)
-
-## Sidosryhmäkartta (Stakeholder map)
-
-TÄHÄN OMA!
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
