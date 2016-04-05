@@ -117,15 +117,7 @@ Ohjelmistosta tulee olemaan yksinkertaisen toimiva.
 
 [Asiakaspolku3 - GPS-kaulapanta (Simo Selin)](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakaspolku3---GPS-kaulapanta-(Simo-Selin))
 
-
-
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
-
-**TÄHÄN BLUEPRINT**
-
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
-
-**TÄHÄN BLUEPRINT**
+[Asiakaspolku4 - Jotain paskaa](Linkki tähän)
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
@@ -137,15 +129,13 @@ Tavoite on, että kummunikointi hoituu mahdollisimman saumattomasti. Tavoite on 
 Oleellisimpana ominaisuutena pidämme videopuhelua sekä OBU:n toimista. Näin ollen asiakas tulee käyttämään tuotetta jatkossa ja tämä mahdollisesti tuottaa tuloja jotka ovat tärkeitä toiminnan jatkumisen kannalta
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1 Videopuhelu
+### Ominaisuus 1 [Videopuhelu](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet-Videopuhelu)
 
-[Tästä pääset ominaisuuden sivuille](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet-Videopuhelu)
+### Ominaisuus 2 [Jakorasia]()
 
-### Ominaisuus 2 Kirjautuminen ja uloskirjautuminen
+### Ominaisuus 3 [GPS-kaulapanta]()
 
-### Ominaisuus 3
-
-### Ominaisuus 4
+### Ominaisuus 4 [Laitteen käyttöönotto/kirjautuminen]()
 
 
 ## Käyttötapaukset (Use Cases)
