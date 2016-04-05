@@ -52,6 +52,7 @@ Käyttöliittymäehdotus(Mobiili)
 ### Ominaisuuteen liittyvät rajaukset
 
 * Lemmikki ei saa olla tarpeeksi iso/vahva laitteen kaatamiseen/rikkomiseen, esimerkiksi karhu.
+* Laitteella täytyy olla vähintään yksi virallisesti nimetty vastuukäyttäjä.
 
 ### Testaus:
 
