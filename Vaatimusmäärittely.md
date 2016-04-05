@@ -115,6 +115,8 @@ Ohjelmistosta tulee olemaan yksinkertaisen toimiva.
 
 [Asiakaspolku2 - Videopuhelun soittaminen (Olga Tammimäki)](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakaspolku---Videopuhelun-soittaminen-(Olga-Tammim%C3%A4ki))
 
+[Asiakaspolku3 - GPS-kaulapanta (Simo Selin)](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakaspolku3---GPS-kaulapanta-(Simo-Selin))
+
 
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
