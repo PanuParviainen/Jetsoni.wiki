@@ -138,12 +138,6 @@ Oleellisimpana ominaisuutena pidämme videopuhelua sekä OBU:n toimista. Näin o
 ### Ominaisuus 4 [Laitteen käyttöönotto/kirjautuminen]()
 
 
-### Alustavat käyttäjätarinat (User Storys)
-
-* Käyttäjänä haluan, että Aatu Apina on puhelun aikana näkyvillä ainakin hetken Tästä tiedän, että Aatu voi hyvin _
-* Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
-
 ### Käyttöliittymänäkymä/mock
 
 [Käyttöliittymän / Mockin esittely kokonaisuudessaan](https://github.com/PanuParviainen/Jetsoni/wiki/%7C%7C-Nettisivut-%7C%7C)
