@@ -121,7 +121,7 @@ Ohjelmistosta tulee olemaan yksinkertaisen toimiva.
 [Asiakaspolku4 - Jakorasia - Makupala (Jamppa K.Ukka)](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakaspolku4---Jakorasia---Makupala-(Jamppa-K.Ukka))
 
 
-## Tärkeimmät piirteet/ominaisuudet (Features)
+## Tärkeimmät [piirteet/ominaisuudet](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet) (Features)
 
 Ominaisuus 1 [Videopuhelu](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet-Videopuhelu)
 
