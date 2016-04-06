@@ -46,7 +46,15 @@ Asiakkaan yrittäessa muodostaa videopuhelu-yhteyttä, hän huomaa ettei se onni
 
 ### Poikkeukset
  
+*1: Asiakaspalveluun soittaa henkilö joka ei ole PetCapsulen asiakas.
 
+*2: Asiakaspalvelu on ruuhkautunut eikä siihen saa yhteyttä.
+
+*3: Asiakaspalvelu on kaatunut jostain syystä.
+
+*4: Asiakkaan ja asiakaspalvelun välillä ei löydy yhteistä kieltä.
+
+*5: Asikaspalvelija ei suorita työtehtäviään vaaditulla tavalla.
 	
 ### Lopputulos	
 
