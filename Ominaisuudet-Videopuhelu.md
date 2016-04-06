@@ -9,10 +9,9 @@ Asiakas on ostanut ja käyttöönottanut PetCapsule järjestelmän. Hänellä on
 Lemmikin omistaja haluaa ottaa yhteyden esimerkiksi lomamatkaltaan tai työmatkaltaan kotiin omalle lemmikkikissalleen. Näin omistaja voi pitää yhteyttä lemmikkiinsä myös kun hän ei ole fyysisesti paikalla.
 
 
-### Käyttötapaukset (Use Cases)
+### [Käyttötapaukset (Use Cases)](https://github.com/PanuParviainen/Jetsoni/wiki/UseCases)
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
 
 ### Alustavat käyttäjätarinat (User Storys)
 
