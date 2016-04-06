@@ -1,12 +1,6 @@
 ## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
 
-Käyttäjä on ollut videopuheluyhteydessä asiakaspalveluun ja katkaisee yhteyden.
-
-## Kuva
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
-
-Alkuperäinen lähde: wikipedia.org
+Käyttäjä on ollut videopuheluyhteydessä ja yhtäkkiä yhteys katkeaa. Asiakas yrittää muodostaa yhteyttä uudestaan muttei onnistu. Hän ottaa yhteyden asiakaspalveluun josta yrittää saada apua yhteyden muodostamiseen.
 
 ###Laatija	Kirjataan laatijan nimi.
 
