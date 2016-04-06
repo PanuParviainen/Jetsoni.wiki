@@ -2,37 +2,38 @@
 
 Asiakkaan yrittäessa muodostaa videopuhelu-yhteyttä, hän huomaa ettei se onnistu. Asiakas ottaa yhteyttä asiakaspalveluun, josta hän pyytää apua muodostaakseen onnistuneesti videopuheluyhteyden.
 
-## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+###Laatija: Jetsoni - Panu Parviainen
 
-Alkuperäinen lähde: wikipedia.org
-
-###Laatija	Kirjataan laatijan nimi.
-
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 6.4.2016 / versio 1.0
+  * Videopuhelun yhteyden muodostaminen (Asiakaspalvelu)
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1: Asiakas
+  * rooli 2: Asiakaspalvelija
+  * rooli 3: IT-asiantuntija
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+*Asiakkaalla täytyy olla PetCapsule -tuote ostettuna ja asennettuna.
+*Asiakkaalla täytyy olla Videopuhelu-ominaisuuteen vaadittavat lisälaitteet ostettuna ja asennettuna/aktivoituna.
+*Asiakkaan on tyätynyt ollaa kirjautuneena järjestelmään omilla tunnuksillaan.
+*Asiakaspalvelussa täytyy olla työntekijä, jolla on oikeudet seurata/muokata asiakkaan toimia järjestelmässä.
+*Asiakkaalla ja asiakaspalvelulla täytyy olla toimiva internet-yhteys.
+*Asiakkaan ja asiakaspalvelijan pitää pystyä kommukoimaan selkeästi yhdellä ennaltamäärätyistä kielistä.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+*1: Asiakas pyytää apua yhteyden muodostamiseen asiakaspalvelusta.
+*2: Asiakas kysyy, mikä yhteydenmuodostamisessa menee mönkään asiakaspalvelusta.
+*3: Järjestelmä näyttää tarvittavat tiedot asiakaspalveluun ja asiakkaalle.
+*4: Asiakaspalvelu tutkii asiakkaan tietoja.
+*5: Asiakaspalvelu tutkii asiakkaan resursseja/yhteyttä.
+*6: Asiakaspalvelu/IT-tuki tekee muokkauksia, jotta yhteys saadaan muodostettua.
+*7: Järjestelmä tallentaa tehdyt muutokset tietokantaan.
+*8: Asiakaspalvelu tekee testaukset muutoksiin.
+*9: Asiakas testaa muutosten toimivuuden.
 
 ### Poikkeukset
  
