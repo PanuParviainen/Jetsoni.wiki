@@ -17,9 +17,9 @@ Alkuperäinen lähde: wikipedia.org
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1: Asiakas
+  * rooli 2: Asiakaspalvelija
+  * rooli 3: IT.
 
 ### Esitiedot/ehdot	
 
