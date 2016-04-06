@@ -18,7 +18,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 [UseCase1 - Palvelun käyttäminen](https://www.lucidchart.com/publicSegments/view/db2d8043-30fd-4f74-99c6-8f2baeacc78f/image.jpeg)
 ![](https://www.lucidchart.com/publicSegments/view/db2d8043-30fd-4f74-99c6-8f2baeacc78f/image.jpeg)
-[Use Case 2](https://www.lucidchart.com/publicSegments/view/d366e7a3-fed4-45dd-9216-2d4f81d15abe/image.jpeg)
+[UseCase2 - Yhteyden katkaiseminen](https://www.lucidchart.com/publicSegments/view/d366e7a3-fed4-45dd-9216-2d4f81d15abe/image.jpeg)
 ![](https://www.lucidchart.com/publicSegments/view/d366e7a3-fed4-45dd-9216-2d4f81d15abe/image.jpeg)
 
 
