@@ -16,8 +16,8 @@
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-[UseCase1 - Palvelun käyttäminen](https://www.lucidchart.com/publicSegments/view/c0280ff2-b79a-4f95-8e35-8f2e26d1e924/image.jpeg)
-![](https://www.lucidchart.com/publicSegments/view/c0280ff2-b79a-4f95-8e35-8f2e26d1e924/image.jpeg)
+[UseCase1 - Palvelun käyttäminen](https://www.lucidchart.com/publicSegments/view/db2d8043-30fd-4f74-99c6-8f2baeacc78f/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/db2d8043-30fd-4f74-99c6-8f2baeacc78f/image.jpeg)
 * [Use Case 2](https://github.com/PanuParviainen/Jetsoni/wiki/Jakorasia---Usecase2)
 * [Malli (ilmeisesti..?](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
 
