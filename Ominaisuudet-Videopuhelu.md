@@ -11,6 +11,8 @@ Lemmikin omistaja haluaa ottaa yhteyden esimerkiksi lomamatkaltaan tai työmatka
 
 ### [Käyttötapaukset (Use Cases)](https://github.com/PanuParviainen/Jetsoni/wiki/UseCases)
 
+[Videopuhelu/Asiakaspalvelu](https://github.com/PanuParviainen/Jetsoni/wiki/Videopuhelu-Asiakaspalvelu-UseCase)
+
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
 ### Alustavat käyttäjätarinat (User Storys)
