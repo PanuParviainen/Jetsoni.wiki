@@ -9,22 +9,23 @@ Loppukäyttäjä ottaa videopuhelu yhteyden lemmikilleen
 
 Alkuperäinen lähde: wikipedia.org
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	Petteri Virtanen
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 6.4.2015 / Versio 1.0
+  * Prosessi	Tämä käyttötapus liittyy Videopuheluun ja yhteyden muodostamiseen
+  * Videopuhelun yhdistäminen
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
   * rooli 1: Asiakas
-  * rooli 2: Asiakaspalvelija
+
   * rooli 3: IT.
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+* Asiakkaan on täytynyt luoda käyttäjätunnukset PetCapsule palveluun.
+* Järjestelmän täytyy tietää yhdistäjä ja yhdistämisen kohde (OBU).
+* Järjestelmä on saanut tiedot puheluun liittyen asiakkaan kirjautuessa järjestelmään
 
 ### Käyttötapauksen kuvaus
 
