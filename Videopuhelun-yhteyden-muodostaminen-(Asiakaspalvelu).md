@@ -26,26 +26,27 @@ Asiakkaan yrittäessa muodostaa videopuhelu-yhteyttä, hän huomaa ettei se onni
 ### Käyttötapauksen kuvaus
 
 *1: Asiakas pyytää apua yhteyden muodostamiseen asiakaspalvelusta.
+
 *2: Asiakas kysyy, mikä yhteydenmuodostamisessa menee mönkään asiakaspalvelusta.
+
 *3: Järjestelmä näyttää tarvittavat tiedot asiakaspalveluun ja asiakkaalle.
+
 *4: Asiakaspalvelu tutkii asiakkaan tietoja.
+
 *5: Asiakaspalvelu tutkii asiakkaan resursseja/yhteyttä.
+
 *6: Asiakaspalvelu/IT-tuki tekee muokkauksia, jotta yhteys saadaan muodostettua.
+
 *7: Järjestelmä tallentaa tehdyt muutokset tietokantaan.
+
 *8: Asiakaspalvelu tekee testaukset muutoksiin.
+
 *9: Asiakas testaa muutosten toimivuuden.
+
 
 ### Poikkeukset
  
-   * P1	
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
 	
 ### Lopputulos	
 
