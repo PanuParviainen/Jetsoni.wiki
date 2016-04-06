@@ -16,7 +16,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Alustavat käyttäjätarinat (User Storys)
 
 
-### Käyttöliittymänäkymä / Mock
+### [Käyttöliittymänäkymä / Mock](https://github.com/PanuParviainen/Jetsoni/wiki/%7C%7C-Nettisivut-%7C%7C)
 
 
 [Selainversio](https://raw.githubusercontent.com/PanuParviainen/Jetsoni/master/Oma%20PetCapsule%20k%C3%A4ytt%C3%A4j%C3%A4.JPG)
