@@ -1,6 +1,4 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
-
-Yleiskuvaus
+##Yleiskuvaus
 Loppukäyttäjä ottaa videopuhelu yhteyden lemmikilleen
 
 ## Kuva
