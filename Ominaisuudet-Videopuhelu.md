@@ -23,6 +23,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 [Mobiiliversio]
 (https://raw.githubusercontent.com/PanuParviainen/Jetsoni/master/PetCapsule4.PNG)
+
 ![](https://raw.githubusercontent.com/PanuParviainen/Jetsoni/master/PetCapsule4.PNG)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
