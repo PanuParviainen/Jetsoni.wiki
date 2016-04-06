@@ -52,6 +52,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Laitteen toiminta on hiljaista ja rauhallista, jotta lemmikki ei pelkää.
 * Vikatilanteita ei voi sattua ilman, että siihen pystytään heti reagoimaan asianmukaisella tavalla.
 
+[Jakorasia - Tuotteen esittyely (Powerpoint) - Vaatimukset](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20-%20Vaatimukset.JPG?raw=true)
+
+![](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20-%20Vaatimukset.JPG?raw=true)
 
 ### Ominaisuuteen liittyvät rajaukset
 
