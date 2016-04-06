@@ -118,7 +118,7 @@ Ohjelmistosta tulee olemaan yksinkertaisen toimiva.
 
 [Asiakaspolku3 - GPS-kaulapanta (Simo Selin)](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakaspolku3---GPS-kaulapanta-(Simo-Selin))
 
-[Asiakaspolku4 - Jotain paskaa](Linkki tähän)
+[Asiakaspolku4 - Jakorasia - Makupala (Jamppa K.Ukka)](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakaspolku4---Jakorasia---Makupala-(Jamppa-K.Ukka))
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
