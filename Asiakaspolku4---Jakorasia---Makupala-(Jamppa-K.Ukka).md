@@ -1,1 +1,3 @@
-https://www.lucidchart.com/publicSegments/view/47c94306-a969-4161-a401-73098d62fac6/image.jpeg
+[Tässä asiakaspolussa](https://www.lucidchart.com/publicSegments/view/47c94306-a969-4161-a401-73098d62fac6/image.jpeg) käytämme [Jamppa K.Ukan asiakaspersoonaa](https://github.com/PanuParviainen/Jetsoni/wiki/Asiakasprofiili:-Jamppa%20K.Ukka) esmerkkinä [Jakorasian makupala - ominaisuuden](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet-Jakorasia) käytöstä.
+
+![](https://www.lucidchart.com/publicSegments/view/47c94306-a969-4161-a401-73098d62fac6/image.jpeg)
