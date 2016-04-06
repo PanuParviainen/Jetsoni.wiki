@@ -31,12 +31,12 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Käyttöliittymänäkymä/mock
 
 
-Käyttöliittymäehdotus(Selain)
+[Käyttöliittymäehdotus(Selain)](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia-K%C3%A4ytt%C3%B6liittym%C3%A4-Selain.JPG?raw=true)
 
 ![Käyttöliitymä-Selain](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia-K%C3%A4ytt%C3%B6liittym%C3%A4-Selain.JPG?raw=true)
 
 
-Käyttöliittymäehdotus(Mobiili)
+[Käyttöliittymäehdotus(Mobiili)](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20k%C3%A4ytt%C3%B6liittym%C3%A4.JPG?raw=true)
 
 ![Käyttöliittymä-Mobiili](https://github.com/PanuParviainen/Jetsoni/blob/master/Jakorasia%20k%C3%A4ytt%C3%B6liittym%C3%A4.JPG?raw=true)
 
