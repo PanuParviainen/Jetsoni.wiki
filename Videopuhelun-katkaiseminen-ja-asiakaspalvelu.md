@@ -19,7 +19,7 @@ Käyttäjä on ollut videopuheluyhteydessä ja yhtäkkiä yhteys katkeaa. Asiaka
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Asiakas tai asiakaspalvelija katkaisee 
+  * 1	
   * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
   * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
 (P1)
