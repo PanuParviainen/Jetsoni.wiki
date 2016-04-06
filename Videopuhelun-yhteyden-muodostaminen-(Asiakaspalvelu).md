@@ -1,6 +1,4 @@
-mTähän vitullinen teksti
-
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+## Videopuhelun yhteyden muodostaminen - Asiakaspalvelu
 
 Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
 Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
