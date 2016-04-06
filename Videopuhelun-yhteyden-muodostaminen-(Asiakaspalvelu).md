@@ -1,7 +1,6 @@
 ## Videopuhelun yhteyden muodostaminen - Asiakaspalvelu
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Asiakkaan yrittäessa muodostaa videopuhelu-yhteyttä, hän huomaa ettei se onnistu. Asiakas ottaa yhteyttä asiakaspalveluun, josta hän pyytää apua muodostaakseen onnistuneesti videopuheluyhteyden.
 
 ## Kuva
 
