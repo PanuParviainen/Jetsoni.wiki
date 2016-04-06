@@ -1,7 +1,7 @@
 ## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Yleiskuvaus
+Loppukäyttäjä ottaa videopuhelu yhteyden lemmikilleen
 
 ## Kuva
 
