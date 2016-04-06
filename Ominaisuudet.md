@@ -5,3 +5,6 @@ LINKITÄ OMINAISUUDET TÄHÄN!
 [Videopuhelu - ominaisuudet](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuudet-Videopuhelu)
 
 [GPS-kaulapanta - ominaisuudet](https://github.com/PanuParviainen/Jetsoni/wiki/GPS-kaulapanta---Ominaisuudet)
+
+
+[Kirjautuminen/Rekisteröityminen](https://github.com/PanuParviainen/Jetsoni/wiki/Ominaisuus4---Laitteen-k%C3%A4ytt%C3%B6%C3%B6notto-kirjautuminen)
