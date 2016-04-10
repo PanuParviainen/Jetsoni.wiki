@@ -1,6 +1,7 @@
 ## Videopuhelun yhteyden muodostaminen - Asiakaspalvelu
 
-Asiakkaan yrittäessa muodostaa videopuhelu-yhteyttä, hän huomaa ettei se onnistu. Asiakas ottaa yhteyttä asiakaspalveluun, josta hän pyytää apua muodostaakseen onnistuneesti videopuheluyhteyden.
+Asiakkaan yrittäessa muodostaa videopuhelu-yhteyttä, hän huomaa ettei se onnistu.
+Asiakas ottaa yhteyttä asiakaspalveluun, josta hän pyytää apua muodostaakseen onnistuneesti videopuheluyhteyden.
 
 
 ###Laatija: Jetsoni - Panu Parviainen
