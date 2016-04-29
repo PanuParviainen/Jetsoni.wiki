@@ -36,7 +36,7 @@ Tee seuraavat toimenpiteet suortittaessa testiässä
 
 ### Huomioitava testin aikana
 
- * *Huomioi:* Sisäänkirjautuessa ilmoitus onnistuneesta kirjautumisesta.
+ * *Huomioi:* Ilmoitus tulee onnistuneesta loppukäyttäjän uloskirjaamisesta
 
 ### Testin lopputilanne (End-State)
 
