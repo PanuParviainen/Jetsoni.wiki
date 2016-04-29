@@ -1,8 +1,8 @@
-## Testitapaus 2.1  : TCID1267 PetCapsule/ Haitallisen käyttäjän uloskirjaaminen
+## Testitapaus 2.1  : TCID1267 PetCapsule/ Loppukäyttäjän uloskirjaaminen
 
   * Testitapauksen suunnittelija: Petteri Virtanen
   * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 28.4.2016
+  * Luontipvm : 29.4.2016
 
 ### Päivityshistoria
 
@@ -10,45 +10,44 @@
 
 ### Testin kuvaus
 
-Haitallinen käyttäjä halutaan uloskirjata palvelusta.
-
+Loppukäyttäjä halutaan uloskirjata palvelusta. Käyttäjä aiheuttaa tässä tapauksessa haittaa toisille käyttäjille tai palvelulle. Testissä käytetään ylläpidon tunnuksia. Uloskirjattavan loppukäyttäjän käyttäjätunnus on Mauri.
+Ylläpidon tunnukset:
+                    - Tunnus: Ylläpito@ ss:yllapito
+  
 ### Testin tavoite
 
-Tavoite on saada onnistunut sisäänkirjautuminen palveluun. Oletuksena käyttäjä kirjoittaa tunnuksensa ja salasanansa oikein.
+Tavoitteena tässä testitapauksessa on tehdä onnistunut loppukäyttäjän uloskirjaaminen palvelusta, käyttäen ylläpidon tunnuksia.
 
 ### Linkit
 
-  * Vaatimus: Asiakkaan kirjautuminen tehdään sähköpostia käyttäen, loppukäyttäjän ei tarvitse miettiä käyttäjätunnustaan   
-  * Ominaisuus: Kirjautuminen sähköpostilla. Loppukäyttäjän ei tarvitse miettiä käyttäjätunnustaan.
+  * Vaatimus: Haitallisen käyttäjän pysyvä uloskirjaus   
+  * Ominaisuus: Ylläpidon tunnuksilla käyttäjän uloskirjaaminen
 
 ### Alkutilanne (Pre-state): 
 
-Palvelu on pystyssä ja ei ole ruuhkautunut. Tunnukset on luotu ja ovat käytettävissä.
+Ylläpidon tunnukset on käyttöön otettu ja kirjautunut. Loppukäyttäjän Maurin tunnukset on käyttöönotettu. Mauri on kirjautunut palveluun ja näkyy aktiivisena. Tilien hallintatyökalu on käyttövalmis. Ylläpidon käyttäjätunnus on valmis kirjaamaan ulos käyttäjän.
 
 ### Testin askeleet
 
 Tee seuraavat toimenpiteet suortittaessa testiässä
- 1. Kirjaa sähköpostikäyttäjätunnus tyhjään tunnus palkkiin
- 2. Kirjaa salasnan tyjään salasana palkkiin
- 3. Tarkista kirjautumisen onnistuminen
- 4. Toista vähintään 10 kertaa
+ 1. Kirjoita haluttu käyttäjätunus (Mauri) oikeaan kenttään ylläpidon käyttäjällä.
+ 2. Kirjaa käyttäjä ulos.
+ 3. Toista uloskirjaus 10 kertaa
 
 ### Huomioitava testin aikana
 
- * *Huomioi:* Tarkkaile testin ohessa mahdollisia tietoturva-aukkoja ja kirjaa ne ylös.
- * *Huomioi:* Sisäänkirjautuessa ilmoitus onnistuneesta kirjautuminen.
+ * *Huomioi:* Sisäänkirjautuessa ilmoitus onnistuneesta kirjautumisesta.
 
 ### Testin lopputilanne (End-State)
 
-Kaikki sisäänkirjautumis testaamiset onnistuvat annetuilla tunnuksilla.
+Loppukäyttäjän Mauri uloskirjaaminen onnistui jokaisella testaus kerralla.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Sisäänkirjautuminen onnistui jokaisella kymmenellä kerralla
 
-PASS Sissänkirjautumisessa ei havaittu tietoturva-aukkoja.
+PASS Loppukäyttäjän uloskirjaaminen onnistui =< 10 kertaa
 
 ___________________________________________________________________________
-FAIL Sisäänkirjautuminen epäonnistui =< 1 kerralla
 
-FAIL Tietoturva-aukko havaittu
+FAIL Loppukäyttäjän uloskirjaaminen epäonnistui =< 1 kerralla
+
