@@ -11,4 +11,9 @@
 ______________________________________________________
 
 - || Testitapaus 1.1 [PetCapsule kirjautuminen/ Narsulle](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-Narsulle)
-- || Testitapaus 1.1 [PetCapsule Loppukäyttäjän uloskirjaaminen/ Narsulle](https://github.com/PanuParviainen/Jetsoni/wiki/testi-narsu)
+- || Testitapaus 2.1 [PetCapsule Loppukäyttäjän uloskirjaaminen/ Narsulle](https://github.com/PanuParviainen/Jetsoni/wiki/testi-narsu)
+
+- || Testitapaus 3.1 [PetCapsule Erikoismerkkien toimiminen salasanassa/ Narsulle](https://github.com/PanuParviainen/Jetsoni/wiki/Erikoismerkkien-toiminta)
+
+
+
