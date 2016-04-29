@@ -1,4 +1,4 @@
-### Testitapaus 1.1  : TCID1267 PetCapsule
+### Testitapaus 1.1  : TCID1267 PetCapsule/ kirjautuminen sähköpostilla ja salasanalla.
 
   * Testitapauksen suunnittelija: Petteri Virtanen
   * Testitapauksen hyväksyjä: Tarhytti
@@ -10,12 +10,11 @@
 
 ### Testin kuvaus
 
-Käyttäjän tulee pystyä kirjautumaan palveluun 5 sekunnissa, kun palvelun kuormitus on noin 80 % 
+Käyttäjä haluaa sisäänkirjuatua palveluun käyttämällä sähköpostiaan ja salasanaa. Käyttäjä tunnus on testi@sposti.fi ja salasana on Salasana1
 
 ### Testin tavoite
 
-Tavoite selvittää, että voiko asiakas luoda ongelmatilanteen kirjautumistilanteessa tai uloskirjautumistilanteessa.
-Tapaukseen vaikuttavien ulkoisten tekijöiden merkitys, kuten ruuhka.
+Tavoite on saada onnistunut sisäänkirjautuminen palveluun. Oletuksena käyttäjä kirjoittaa tunnuksensa ja salasanansa oikein.
 
 ### Linkit
 
