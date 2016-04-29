@@ -8,6 +8,6 @@
 - || Testitapaus 6 [PetCapsule rekisteröityminen](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-6)
 - || Testitapaus 7 [Jakorasia - anturit/tunnistimet](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-7---Jakorasian-anturit-tunnistimet)
 
-
+______________________________________________________
 
 - || Testitapaus 1.1 [PetCapsule kirjautuminen/ Narsulle](https://github.com/PanuParviainen/Jetsoni/wiki/Testitapaus-Narsulle)
