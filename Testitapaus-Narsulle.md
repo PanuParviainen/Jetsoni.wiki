@@ -10,7 +10,7 @@
 
 ### Testin kuvaus
 
-Käyttäjä haluaa sisäänkirjuatua palveluun käyttämällä sähköpostiaan ja salasanaa. Käyttäjä tunnus on testi@sposti.fi ja salasana on Salasana1
+Käyttäjä haluaa sisäänkirjuatua palveluun käyttämällä sähköpostiaan ja salasanaa. Käyttäjä tunnus on testi@sposti.fi ja salasana on Salasana1. Testaamiseen käytetään selainta.
 
 ### Testin tavoite
 
@@ -18,37 +18,37 @@ Tavoite on saada onnistunut sisäänkirjautuminen palveluun. Oletuksena käyttä
 
 ### Linkit
 
-  * Vaatimus: [REQIDXXX]() Asiakkaan kirjautuminen palveluun saa kestää normaalisti korkeintaan (4) sekuntia, sekä uloskirjautuminen   
-  * Käyttötapaus: ![](https://www.lucidchart.com/publicSegments/view/d97b7ed5-3cc2-4b69-93ea-21926df86b7b/image.png)
-
+  * Vaatimus: Asiakkaan kirjautuminen tehdään sähköpostia käyttäen, loppukäyttäjän ei tarvitse miettiä käyttäjätunnustaan   
+  * Ominaisuus: Kirjautuminen sähköpostilla. Loppukäyttäjän ei tarvitse miettiä käyttäjätunnustaan.
 
 ### Alkutilanne (Pre-state): 
 
-Tunnukset täytyy olla luotu ja OBU asennettu.
+Palvelu on pystyssä ja ei ole ruuhkautunut. Tunnukset on luotu ja ovat käytettävissä.
 
-### Testiaskeleet (Test Steps)
+### Testin askeleet
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 40% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjautumisen aika kunnes tunnus ja salasana on syötetty.
- 3. Mittaa uloskirjautumisen aika.
+Tee seuraavat toimenpiteet suortittaessa testiässä
+ 1. Kirjaa sähköpostikäyttäjätunnus tyhjään tunnus palkkiin
+ 2. Kirjaa salasnan tyjään salasana palkkiin
+ 3. Tarkista kirjautumisen onnistuminen
+ 4. Toista vähintään 10 kertaa
 
 ### Huomioitava testin aikana
 
- * *Huomioi:* Erikoismerkkien toimivuus.
- * *Huomioi:* Uloskirjautuessa ilmoitus onnistuuneesta uloskirjauksesta
+ * *Huomioi:* Tarkkaile testin ohessa mahdollisia tietoturva-aukkoja ja kirjaa ne ylös.
+ * *Huomioi:* Sisäänkirjautuessa ilmoitus onnistuneesta kirjautuminen.
 
 ### Testin lopputilanne (End-State)
 
-Jokainen ulos -ja sisäänkirjautuminen onnistuu alle 4 sekunnissa. Ilman ongelmatilanteita.
+Kaikki sisäänkirjautumis testaamiset onnistuvat annetuilla tunnuksilla.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 4 sekuntia
+PASS Sisäänkirjautuminen onnistui jokaisella kymmenellä kerralla
 
-PASS Uloskirjaantumiseen kului aikaa =< 4 sekuntia
+PASS Sissänkirjautumisessa ei havaittu tietoturva-aukkoja.
+
 ___________________________________________________________
-FAIL Kirjaantumiseen kului aikaa  > 4 sekuntia
+FAIL Sisäänkirjautuminen epäonnistui =< 1 kerralla
 
-FAIL Uloskirjaantumiseen kului aikaa =< 4 sekuntia
+FAIL Tietoturva-aukko havaittu
