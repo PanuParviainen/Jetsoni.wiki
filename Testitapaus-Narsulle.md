@@ -28,8 +28,8 @@ Palvelu on pystyssä ja ei ole ruuhkautunut. Tunnukset on luotu ja ovat käytett
 ### Testin askeleet
 
 Tee seuraavat toimenpiteet suortittaessa testiässä
- 1. Kirjaa sähköpostikäyttäjätunnus tyhjään tunnus palkkiin
- 2. Kirjaa salasnan tyjään salasana palkkiin
+ 1. Kirjaa sähköpostikäyttäjätunnus tyhjään tunnus palkkiin ja oikein
+ 2. Kirjaa salasnan tyjään salasana palkkiin ja oikein
  3. Tarkista kirjautumisen onnistuminen
  4. Toista vähintään 10 kertaa
 
