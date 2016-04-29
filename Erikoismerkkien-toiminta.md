@@ -10,43 +10,42 @@
 
 ### Testin kuvaus
 
-Loppukäyttäjä halutaan uloskirjata palvelusta. Käyttäjä aiheuttaa tässä tapauksessa haittaa toisille käyttäjille tai palvelulle. Testissä käytetään ylläpidon tunnuksia. Uloskirjattavan loppukäyttäjän käyttäjätunnus on Mauri.
-Ylläpidon tunnukset:
-                    - Tunnus: Ylläpito@ ss:yllapito
+Testataan loppukäyttäjällä erikoismerkkien toimivuus käyttäjän salasanassa. Testaus tapahtuu tunnusten luonti vaiheessa. Salasanakentään kirjoitetaan vain erikoismerkkejä. Testitapaukseen ei tarvitse syöttää muuta kuin salasanakenttään erikoismerkkejä. Käyttäjätunnus on - (viiva, on asetettu automaattiseksi nimeksi), jotta voidaan poistaa tarvittaessa luodut tunnukset. Kentän maksimi merkkimäärä on 25 kappaletta.
   
 ### Testin tavoite
 
-Tavoitteena tässä testitapauksessa on tehdä onnistunut loppukäyttäjän uloskirjaaminen palvelusta, käyttäen ylläpidon tunnuksia.
+Tavoitteena tässä testitapauksessa on onnistua käyttämään kaikkia erikoismerkkejä salasanassa.           
 
 ### Linkit
 
-  * Vaatimus: Haitallisen käyttäjän pysyvä uloskirjaus   
-  * Ominaisuus: Ylläpidon tunnuksilla käyttäjän uloskirjaaminen
+  * Vaatimus: Erikoismerkkien toimivuus salasanassa 
+  * Ominaisuus: Erikoismerkkien käyttö salasanassa 
 
 ### Alkutilanne (Pre-state): 
 
-Ylläpidon tunnukset on käyttöön otettu ja kirjautunut. Loppukäyttäjän Maurin tunnukset on käyttöönotettu. Mauri on kirjautunut palveluun ja näkyy aktiivisena. Tilien hallintatyökalu on käyttövalmis. Ylläpidon käyttäjätunnus on valmis kirjaamaan ulos käyttäjän.
+Salasanakenttä on tyhjä ja siihen voidaan syöttää tekstiä. Palvelu on pystyssä. Käyttäjätunnus on - (viiva)
 
 ### Testin askeleet
 
 Tee seuraavat toimenpiteet suortittaessa testiässä
- 1. Kirjoita haluttu käyttäjätunus (Mauri) oikeaan kenttään ylläpidon käyttäjällä.
- 2. Kirjaa käyttäjä ulos.
- 3. Toista uloskirjaus 10 kertaa
+ 1. Varmista, että salasanakenttä on tyhjä.
+ 2. Kirjoita kenttään erikoismerkit (maksimissaan 25 kappaletta kerralla)
+ 3. Toista erikoismerkkien syöttämistä kunnes kaikki on käyty läpi.
 
 ### Huomioitava testin aikana
 
- * *Huomioi:* Ilmoitus tulee onnistuneesta loppukäyttäjän uloskirjaamisesta
+ * *Huomioi:* Kun erikoismerkit on hyväksytty huomaa ilmoitus "Salasanan luonti onnistui!"
+ * *Huomioi:* Kirjaa ylös epäonnistuneet erikoismerkit.
 
 ### Testin lopputilanne (End-State)
 
-Loppukäyttäjän Mauri uloskirjaaminen onnistui jokaisella testaus kerralla.
+Kaikki erikoismerkit toimivat salasanaa luodessa.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 
-PASS Loppukäyttäjän uloskirjaaminen onnistui =< 10 kertaa
+PASS-- Erikoismerkit menevät läpi salasanan luomisessa.
 
 ___________________________________________________________________________
 
-FAIL Loppukäyttäjän uloskirjaaminen epäonnistui =< 1 kerralla
+FAIL-- Erikoismerkkiä ei hyväksytä
